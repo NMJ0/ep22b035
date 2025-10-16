@@ -1,0 +1,389 @@
+/home/ep22b035/.local/lib/python3.13/site-packages/avalanche/training/templates/base.py:468: PositionalArgumentsDeprecatedWarning: Avalanche is transitioning to strategy constructors that accept named (keyword) arguments only. This is done to ensure that there is no confusion regarding the meaning of each argument (strategies can have many arguments). Your are passing 3 positional arguments to the Naive.__init__ method. Consider passing them as names arguments. The ability to pass positional arguments will be removed in the future.
+  warnings.warn(error_str, category=PositionalArgumentsDeprecatedWarning)
+Using device: cuda
+Starting experiment...
+============================================================
+
+🔄 EXPERIENCE 0
+Current Classes: [2, 6]
+Training samples: 11876
+🔍 Testing data access...
+Testing data access for experience...
+Dataset type: <class 'avalanche.benchmarks.utils.classification_dataset.TaskAwareSupervisedClassificationDataset'>
+Dataset length: 11876
+Successfully loaded batch 0
+Batch type: <class 'list'>
+Batch length: 3
+Data shape: torch.Size([4, 1, 28, 28])
+Target shape: torch.Size([4])
+✅ Data access test passed!
+Training...
+-- >> Start of training phase << --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:08<00:00,  2.92it/s]
+Epoch 0 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 1.1842
+	Loss_MB/train_phase/train_stream/Task000 = 0.3961
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.6898
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9255
+-- >> End of training phase << --
+✅ Training completed
+Computing accuracy on the whole test set
+-- >> Start of eval phase << --
+-- Starting eval on experience 0 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:03<00:00,  5.27it/s]
+> Eval on experience 0 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp000 = 0.3411
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp000 = 0.9568
+-- Starting eval on experience 1 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 22/22 [00:04<00:00,  5.45it/s]
+> Eval on experience 1 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp001 = 4.4142
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp001 = 0.0000
+-- Starting eval on experience 2 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 19/19 [00:03<00:00,  5.23it/s]
+> Eval on experience 2 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp002 = 4.1706
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp002 = 0.0000
+-- Starting eval on experience 3 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:03<00:00,  5.42it/s]
+> Eval on experience 3 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp003 = 4.8653
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp003 = 0.0000
+-- Starting eval on experience 4 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 21/21 [00:03<00:00,  5.35it/s]
+> Eval on experience 4 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp004 = 4.4145
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp004 = 0.0000
+-- >> End of eval phase << --
+	ConfusionMatrix_Stream/eval_phase/test_stream =
+tensor([[  0,   0, 686,   0,   0,   0, 294,   0,   0,   0],
+        [  0,   0, 963,   0,   0,   0, 172,   0,   0,   0],
+        [  0,   0, 993,   0,   0,   0,  39,   0,   0,   0],
+        [  0,   0, 934,   0,   0,   0,  76,   0,   0,   0],
+        [  0,   0, 391,   0,   0,   0, 591,   0,   0,   0],
+        [  0,   0, 606,   0,   0,   0, 286,   0,   0,   0],
+        [  0,   0,  47,   0,   0,   0, 911,   0,   0,   0],
+        [  0,   0, 882,   0,   0,   0, 146,   0,   0,   0],
+        [  0,   0, 869,   0,   0,   0, 105,   0,   0,   0],
+        [  0,   0, 515,   0,   0,   0, 494,   0,   0,   0]])
+	Loss_Stream/eval_phase/test_stream/Task000 = 3.6478
+	StreamForgetting/eval_phase/test_stream = 0.0000
+	Top1_Acc_Stream/eval_phase/test_stream/Task000 = 0.1904
+🧠 Computing Fisher Information Matrix for Experience 0...
+Extracting data from experience with 11876 total samples...
+Created DataLoader with 500 samples
+Computing Fisher Information Matrix...
+❌ Fisher Information computation failed for experience 0: Expected all tensors to be on the same device, but found at least two devices, cpu and cuda:0! (when checking argument for argument mat1 in method wrapper_CUDA_addmm)
+Error details: RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cpu and cuda:0! (when checking argument for argument mat1 in method wrapper_CUDA_addmm)
+--------------------------------------------------
+
+🔄 EXPERIENCE 1
+Current Classes: [8, 1]
+Training samples: 12593
+🔍 Testing data access...
+Testing data access for experience...
+Dataset type: <class 'avalanche.benchmarks.utils.classification_dataset.TaskAwareSupervisedClassificationDataset'>
+Dataset length: 12593
+Successfully loaded batch 0
+Batch type: <class 'list'>
+Batch length: 3
+Data shape: torch.Size([4, 1, 28, 28])
+Target shape: torch.Size([4])
+✅ Data access test passed!
+Training...
+-- >> Start of training phase << --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 26/26 [00:08<00:00,  2.93it/s]
+Epoch 0 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 1.8261
+	Loss_MB/train_phase/train_stream/Task000 = 0.3465
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.5111
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9247
+-- >> End of training phase << --
+✅ Training completed
+Computing accuracy on the whole test set
+-- >> Start of eval phase << --
+-- Starting eval on experience 0 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:03<00:00,  5.13it/s]
+> Eval on experience 0 (Task 0) from test stream ended.
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp000 = 0.9452
+	Loss_Exp/eval_phase/test_stream/Task000/Exp000 = 2.7338
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp000 = 0.0116
+-- Starting eval on experience 1 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 22/22 [00:04<00:00,  5.48it/s]
+> Eval on experience 1 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp001 = 0.2669
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp001 = 0.9635
+-- Starting eval on experience 2 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 19/19 [00:03<00:00,  5.28it/s]
+> Eval on experience 2 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp002 = 4.6392
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp002 = 0.0000
+-- Starting eval on experience 3 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:03<00:00,  5.40it/s]
+> Eval on experience 3 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp003 = 5.1281
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp003 = 0.0000
+-- Starting eval on experience 4 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 21/21 [00:03<00:00,  5.30it/s]
+> Eval on experience 4 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp004 = 4.7570
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp004 = 0.0000
+-- >> End of eval phase << --
+	ConfusionMatrix_Stream/eval_phase/test_stream =
+tensor([[   0,    5,    0,    0,    0,    0,    0,    0,  975,    0],
+        [   0, 1097,    0,    0,    0,    0,    0,    0,   38,    0],
+        [   0,  208,    0,    0,    0,    0,    0,    0,  824,    0],
+        [   0,   94,    0,    0,    0,    0,    0,    0,  916,    0],
+        [   0,   60,    0,    0,    0,    0,    0,    0,  922,    0],
+        [   0,   86,    0,    0,    0,    0,    0,    0,  806,    0],
+        [   0,   74,    0,    0,    0,    0,   23,    0,  861,    0],
+        [   0,  142,    0,    0,    0,    0,    0,    0,  886,    0],
+        [   0,   39,    0,    0,    0,    0,    0,    0,  935,    0],
+        [   0,   50,    0,    0,    0,    0,    0,    0,  959,    0]])
+	Loss_Stream/eval_phase/test_stream/Task000 = 3.4591
+	StreamForgetting/eval_phase/test_stream = 0.9452
+	Top1_Acc_Stream/eval_phase/test_stream/Task000 = 0.2055
+🧠 Computing Fisher Information Matrix for Experience 1...
+Extracting data from experience with 12593 total samples...
+Created DataLoader with 500 samples
+Computing Fisher Information Matrix...
+❌ Fisher Information computation failed for experience 1: Expected all tensors to be on the same device, but found at least two devices, cpu and cuda:0! (when checking argument for argument mat1 in method wrapper_CUDA_addmm)
+Error details: RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cpu and cuda:0! (when checking argument for argument mat1 in method wrapper_CUDA_addmm)
+--------------------------------------------------
+
+🔄 EXPERIENCE 2
+Current Classes: [4, 5]
+Training samples: 11263
+🔍 Testing data access...
+Testing data access for experience...
+Dataset type: <class 'avalanche.benchmarks.utils.classification_dataset.TaskAwareSupervisedClassificationDataset'>
+Dataset length: 11263
+Successfully loaded batch 0
+Batch type: <class 'list'>
+Batch length: 3
+Data shape: torch.Size([4, 1, 28, 28])
+Target shape: torch.Size([4])
+✅ Data access test passed!
+Training...
+-- >> Start of training phase << --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 23/23 [00:07<00:00,  2.98it/s]
+Epoch 0 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 2.4157
+	Loss_MB/train_phase/train_stream/Task000 = 0.7297
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.3361
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9163
+-- >> End of training phase << --
+✅ Training completed
+Computing accuracy on the whole test set
+-- >> Start of eval phase << --
+-- Starting eval on experience 0 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:03<00:00,  5.60it/s]
+> Eval on experience 0 (Task 0) from test stream ended.
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp000 = 0.9417
+	Loss_Exp/eval_phase/test_stream/Task000/Exp000 = 2.4117
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp000 = 0.0151
+-- Starting eval on experience 1 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 22/22 [00:04<00:00,  5.47it/s]
+> Eval on experience 1 (Task 0) from test stream ended.
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp001 = 0.4519
+	Loss_Exp/eval_phase/test_stream/Task000/Exp001 = 1.5531
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp001 = 0.5116
+-- Starting eval on experience 2 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 19/19 [00:03<00:00,  5.49it/s]
+> Eval on experience 2 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp002 = 0.6489
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp002 = 0.9253
+-- Starting eval on experience 3 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:03<00:00,  5.31it/s]
+> Eval on experience 3 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp003 = 4.0454
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp003 = 0.0000
+-- Starting eval on experience 4 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 21/21 [00:03<00:00,  5.28it/s]
+> Eval on experience 4 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp004 = 3.8606
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp004 = 0.0000
+-- >> End of eval phase << --
+	ConfusionMatrix_Stream/eval_phase/test_stream =
+tensor([[   0,    0,    0,    0,   72,  908,    0,    0,    0,    0],
+        [   0, 1079,    0,    0,   44,   12,    0,    0,    0,    0],
+        [   0,  215,    5,    0,  502,  309,    1,    0,    0,    0],
+        [   0,   16,    0,    0,   74,  920,    0,    0,    0,    0],
+        [   0,    4,    0,    0,  977,    1,    0,    0,    0,    0],
+        [   0,   13,    0,    0,  122,  757,    0,    0,    0,    0],
+        [   0,   23,    0,    0,  724,  186,   25,    0,    0,    0],
+        [   0,   66,    0,    0,  940,   22,    0,    0,    0,    0],
+        [   0,   17,    0,    0,  252,  705,    0,    0,    0,    0],
+        [   0,    7,    0,    0,  957,   45,    0,    0,    0,    0]])
+	Loss_Stream/eval_phase/test_stream/Task000 = 2.5205
+	StreamForgetting/eval_phase/test_stream = 0.6968
+	Top1_Acc_Stream/eval_phase/test_stream/Task000 = 0.2843
+🧠 Computing Fisher Information Matrix for Experience 2...
+Extracting data from experience with 11263 total samples...
+Created DataLoader with 500 samples
+Computing Fisher Information Matrix...
+❌ Fisher Information computation failed for experience 2: Expected all tensors to be on the same device, but found at least two devices, cpu and cuda:0! (when checking argument for argument mat1 in method wrapper_CUDA_addmm)
+Error details: RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cpu and cuda:0! (when checking argument for argument mat1 in method wrapper_CUDA_addmm)
+--------------------------------------------------
+
+🔄 EXPERIENCE 3
+Current Classes: [0, 9]
+Training samples: 11872
+🔍 Testing data access...
+Testing data access for experience...
+Dataset type: <class 'avalanche.benchmarks.utils.classification_dataset.TaskAwareSupervisedClassificationDataset'>
+Dataset length: 11872
+Successfully loaded batch 0
+Batch type: <class 'list'>
+Batch length: 3
+Data shape: torch.Size([4, 1, 28, 28])
+Target shape: torch.Size([4])
+✅ Data access test passed!
+Training...
+-- >> Start of training phase << --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:08<00:00,  2.87it/s]
+Epoch 0 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 2.1323
+	Loss_MB/train_phase/train_stream/Task000 = 0.5693
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.3795
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9543
+-- >> End of training phase << --
+✅ Training completed
+Computing accuracy on the whole test set
+-- >> Start of eval phase << --
+-- Starting eval on experience 0 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:03<00:00,  5.23it/s]
+> Eval on experience 0 (Task 0) from test stream ended.
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp000 = 0.9548
+	Loss_Exp/eval_phase/test_stream/Task000/Exp000 = 2.5984
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp000 = 0.0020
+-- Starting eval on experience 1 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 22/22 [00:03<00:00,  5.57it/s]
+> Eval on experience 1 (Task 0) from test stream ended.
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp001 = 0.5059
+	Loss_Exp/eval_phase/test_stream/Task000/Exp001 = 2.1728
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp001 = 0.4576
+-- Starting eval on experience 2 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 19/19 [00:03<00:00,  5.21it/s]
+> Eval on experience 2 (Task 0) from test stream ended.
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp002 = 0.9221
+	Loss_Exp/eval_phase/test_stream/Task000/Exp002 = 2.0569
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp002 = 0.0032
+-- Starting eval on experience 3 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:03<00:00,  5.27it/s]
+> Eval on experience 3 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp003 = 0.4473
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp003 = 0.9698
+-- Starting eval on experience 4 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 21/21 [00:04<00:00,  5.24it/s]
+> Eval on experience 4 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp004 = 3.5976
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp004 = 0.0000
+-- >> End of eval phase << --
+	ConfusionMatrix_Stream/eval_phase/test_stream =
+tensor([[958,   0,   0,   0,   0,   0,   0,   0,   0,  22],
+        [  2, 965,   0,   0,   0,   1,   0,   0,   0, 167],
+        [491, 142,   3,   0,   2,   4,   0,   0,   0, 390],
+        [340,   1,   0,   0,   0,  20,   0,   0,   0, 649],
+        [ 37,   0,   0,   0,   2,   0,   0,   0,   0, 943],
+        [355,   5,   0,   0,   1,   4,   0,   0,   0, 527],
+        [486,   6,   0,   0,   1,   0,   1,   0,   0, 464],
+        [ 47,  13,   0,   0,   0,   0,   0,   0,   0, 968],
+        [134,   2,   0,   0,   0,   0,   0,   0,   0, 838],
+        [ 37,   1,   0,   0,   0,   0,   0,   0,   0, 971]])
+	Loss_Stream/eval_phase/test_stream/Task000 = 2.1829
+	StreamForgetting/eval_phase/test_stream = 0.7943
+	Top1_Acc_Stream/eval_phase/test_stream/Task000 = 0.2904
+🧠 Computing Fisher Information Matrix for Experience 3...
+Extracting data from experience with 11872 total samples...
+Created DataLoader with 500 samples
+Computing Fisher Information Matrix...
+❌ Fisher Information computation failed for experience 3: Expected all tensors to be on the same device, but found at least two devices, cpu and cuda:0! (when checking argument for argument mat1 in method wrapper_CUDA_addmm)
+Error details: RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cpu and cuda:0! (when checking argument for argument mat1 in method wrapper_CUDA_addmm)
+--------------------------------------------------
+
+🔄 EXPERIENCE 4
+Current Classes: [3, 7]
+Training samples: 12396
+🔍 Testing data access...
+Testing data access for experience...
+Dataset type: <class 'avalanche.benchmarks.utils.classification_dataset.TaskAwareSupervisedClassificationDataset'>
+Dataset length: 12396
+Successfully loaded batch 0
+Batch type: <class 'list'>
+Batch length: 3
+Data shape: torch.Size([4, 1, 28, 28])
+Target shape: torch.Size([4])
+✅ Data access test passed!
+Training...
+-- >> Start of training phase << --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:08<00:00,  2.98it/s]
+Epoch 0 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 2.2869
+	Loss_MB/train_phase/train_stream/Task000 = 0.9524
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.2794
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9369
+-- >> End of training phase << --
+✅ Training completed
+Computing accuracy on the whole test set
+-- >> Start of eval phase << --
+-- Starting eval on experience 0 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:03<00:00,  5.26it/s]
+> Eval on experience 0 (Task 0) from test stream ended.
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp000 = 0.9447
+	Loss_Exp/eval_phase/test_stream/Task000/Exp000 = 2.5566
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp000 = 0.0121
+-- Starting eval on experience 1 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 22/22 [00:04<00:00,  5.33it/s]
+> Eval on experience 1 (Task 0) from test stream ended.
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp001 = 0.5036
+	Loss_Exp/eval_phase/test_stream/Task000/Exp001 = 2.1760
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp001 = 0.4599
+-- Starting eval on experience 2 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 19/19 [00:03<00:00,  5.29it/s]
+> Eval on experience 2 (Task 0) from test stream ended.
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp002 = 0.9253
+	Loss_Exp/eval_phase/test_stream/Task000/Exp002 = 2.6215
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp002 = 0.0000
+-- Starting eval on experience 3 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:03<00:00,  5.46it/s]
+> Eval on experience 3 (Task 0) from test stream ended.
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp003 = 0.5113
+	Loss_Exp/eval_phase/test_stream/Task000/Exp003 = 1.2139
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp003 = 0.4585
+-- Starting eval on experience 4 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 21/21 [00:03<00:00,  5.47it/s]
+> Eval on experience 4 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp004 = 0.8469
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp004 = 0.9544
+-- >> End of eval phase << --
+	ConfusionMatrix_Stream/eval_phase/test_stream =
+tensor([[908,   0,   0,  29,   0,   0,   0,  43,   0,   0],
+        [  0, 970,   0, 116,   0,   1,   0,  48,   0,   0],
+        [151,  58,   3, 618,   1,   0,   0, 195,   0,   6],
+        [  7,   1,   0, 956,   0,   0,   0,  46,   0,   0],
+        [ 28,   0,   0,  20,   0,   0,   0, 875,   0,  59],
+        [ 37,   6,   0, 581,   0,   0,   0, 264,   0,   4],
+        [449,   7,   0, 202,   1,   0,  21, 256,   0,  22],
+        [  1,  11,   0,  27,   0,   0,   0, 989,   0,   0],
+        [ 11,   1,   0, 719,   0,   0,   0, 241,   0,   2],
+        [ 16,   1,   0,  41,   0,   0,   0, 947,   0,   4]])
+	Loss_Stream/eval_phase/test_stream/Task000 = 1.8730
+	StreamForgetting/eval_phase/test_stream = 0.7212
+	Top1_Acc_Stream/eval_phase/test_stream/Task000 = 0.3851
+🧠 Computing Fisher Information Matrix for Experience 4...
+Extracting data from experience with 12396 total samples...
+Created DataLoader with 500 samples
+Computing Fisher Information Matrix...
+❌ Fisher Information computation failed for experience 4: Expected all tensors to be on the same device, but found at least two devices, cpu and cuda:0! (when checking argument for argument mat1 in method wrapper_CUDA_addmm)
+Error details: RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cpu and cuda:0! (when checking argument for argument mat1 in method wrapper_CUDA_addmm)
+--------------------------------------------------
+
+❌ No Fisher Information data was collected!
+The training completed but Fisher Information analysis failed.
+This might be due to dataset access issues.
+✅ Model saved as final_splitmnist_model.pth
+
+🔍 For detailed analysis, check the generated files:
+
+✅ Experiment completed successfully!

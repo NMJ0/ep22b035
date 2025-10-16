@@ -1,0 +1,129 @@
+/home/ep22b035/.local/lib/python3.13/site-packages/avalanche/training/templates/base.py:468: PositionalArgumentsDeprecatedWarning: Avalanche is transitioning to strategy constructors that accept named (keyword) arguments only. This is done to ensure that there is no confusion regarding the meaning of each argument (strategies can have many arguments). Your are passing 3 positional arguments to the Naive.__init__ method. Consider passing them as names arguments. The ability to pass positional arguments will be removed in the future.
+  warnings.warn(error_str, category=PositionalArgumentsDeprecatedWarning)
+Using device: cuda
+Starting experiment...
+============================================================
+
+🔄 EXPERIENCE 0
+Current Classes: [2, 6]
+Training samples: 11876
+Training...
+-- >> Start of training phase << --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:08<00:00,  2.94it/s]
+Epoch 0 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 1.1811
+	Loss_MB/train_phase/train_stream/Task000 = 0.4189
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.6895
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.8989
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:08<00:00,  2.93it/s]
+Epoch 1 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.2661
+	Loss_MB/train_phase/train_stream/Task000 = 0.1829
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9379
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9707
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:08<00:00,  2.85it/s]
+Epoch 2 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.1782
+	Loss_MB/train_phase/train_stream/Task000 = 0.1413
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9499
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9601
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:08<00:00,  2.83it/s]
+Epoch 3 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.1454
+	Loss_MB/train_phase/train_stream/Task000 = 0.1312
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9560
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9681
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:08<00:00,  2.83it/s]
+Epoch 4 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.1272
+	Loss_MB/train_phase/train_stream/Task000 = 0.1166
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9599
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9574
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:08<00:00,  2.95it/s]
+Epoch 5 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.1163
+	Loss_MB/train_phase/train_stream/Task000 = 0.1402
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9637
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9548
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:08<00:00,  2.89it/s]
+Epoch 6 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.1079
+	Loss_MB/train_phase/train_stream/Task000 = 0.1165
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9651
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9628
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:08<00:00,  2.89it/s]
+Epoch 7 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.1006
+	Loss_MB/train_phase/train_stream/Task000 = 0.0929
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9667
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9681
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:08<00:00,  2.89it/s]
+Epoch 8 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0963
+	Loss_MB/train_phase/train_stream/Task000 = 0.0768
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9684
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9761
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:08<00:00,  2.85it/s]
+Epoch 9 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0910
+	Loss_MB/train_phase/train_stream/Task000 = 0.0707
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9693
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9814
+-- >> End of training phase << --
+✅ Training completed
+Computing accuracy on the whole test set
+-- >> Start of eval phase << --
+-- Starting eval on experience 0 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:03<00:00,  5.25it/s]
+> Eval on experience 0 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp000 = 0.0711
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp000 = 0.9754
+-- Starting eval on experience 1 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 22/22 [00:03<00:00,  5.62it/s]
+> Eval on experience 1 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp001 = 7.2683
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp001 = 0.0000
+-- Starting eval on experience 2 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 19/19 [00:03<00:00,  5.14it/s]
+> Eval on experience 2 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp002 = 6.6537
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp002 = 0.0000
+-- Starting eval on experience 3 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:03<00:00,  5.25it/s]
+> Eval on experience 3 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp003 = 7.6398
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp003 = 0.0000
+-- Starting eval on experience 4 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 21/21 [00:03<00:00,  5.26it/s]
+> Eval on experience 4 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp004 = 7.3997
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp004 = 0.0000
+-- >> End of eval phase << --
+	ConfusionMatrix_Stream/eval_phase/test_stream =
+tensor([[   0,    0,  412,    0,    0,    0,  568,    0,    0,    0],
+        [   0,    0, 1060,    0,    0,    0,   75,    0,    0,    0],
+        [   0,    0,  995,    0,    0,    0,   37,    0,    0,    0],
+        [   0,    0,  922,    0,    0,    0,   88,    0,    0,    0],
+        [   0,    0,  257,    0,    0,    0,  725,    0,    0,    0],
+        [   0,    0,  479,    0,    0,    0,  413,    0,    0,    0],
+        [   0,    0,   12,    0,    0,    0,  946,    0,    0,    0],
+        [   0,    0,  855,    0,    0,    0,  173,    0,    0,    0],
+        [   0,    0,  819,    0,    0,    0,  155,    0,    0,    0],
+        [   0,    0,  544,    0,    0,    0,  465,    0,    0,    0]])
+	Loss_Stream/eval_phase/test_stream/Task000 = 5.8216
+	StreamForgetting/eval_phase/test_stream = 0.0000
+	Top1_Acc_Stream/eval_phase/test_stream/Task000 = 0.1941
+🧠 Computing Fisher Information Matrix for Experience 0...
+Traceback (most recent call last):
+  File "/data/ep22b035/continual_learning_with_fisher.py", line 296, in <module>
+    fisher_history, results, param_sensitivity, top_params = run_continual_learning_with_fisher_analysis()
+                                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/data/ep22b035/continual_learning_with_fisher.py", line 107, in run_continual_learning_with_fisher_analysis
+    fisher_loader = extract_experience_data(experience, num_samples=500)
+  File "/data/ep22b035/fisher_info_analysis.py", line 102, in extract_experience_data
+    data, target, _ = dataset[idx]
+                      ~~~~~~~^^^^^
+  File "/home/ep22b035/.local/lib/python3.13/site-packages/avalanche/benchmarks/utils/data.py", line 364, in __getitem__
+    elem.append(da[idx])  # type: ignore
+    ^^^^^^^^^^^
+AttributeError: '_FlatDataWithTransform' object has no attribute 'append'

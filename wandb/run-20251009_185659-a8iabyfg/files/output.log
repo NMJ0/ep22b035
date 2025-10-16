@@ -1,0 +1,80 @@
+/home/ep22b035/.local/lib/python3.13/site-packages/avalanche/training/templates/base.py:468: PositionalArgumentsDeprecatedWarning: Avalanche is transitioning to strategy constructors that accept named (keyword) arguments only. This is done to ensure that there is no confusion regarding the meaning of each argument (strategies can have many arguments). Your are passing 3 positional arguments to the Naive.__init__ method. Consider passing them as names arguments. The ability to pass positional arguments will be removed in the future.
+  warnings.warn(error_str, category=PositionalArgumentsDeprecatedWarning)
+Using device: cuda
+Starting experiment...
+============================================================
+
+🔄 EXPERIENCE 0
+Current Classes: [2, 6]
+Training samples: 11876
+Model device: cuda:0
+🔍 Testing data access...
+Testing data access for experience...
+Dataset type: <class 'avalanche.benchmarks.utils.classification_dataset.TaskAwareSupervisedClassificationDataset'>
+Dataset length: 11876
+Successfully loaded batch 0
+Batch type: <class 'list'>
+Batch length: 3
+Data shape: torch.Size([4, 1, 28, 28])
+Target shape: torch.Size([4])
+Data device: cpu
+Target device: cpu
+✅ Data access test passed!
+Training...
+-- >> Start of training phase << --
+ 29%|████████████████████████████████████████▎                                                                                                 | 7/24 [00:02<00:06,  2.50it/s]
+Traceback (most recent call last):
+  File "/data/ep22b035/continual_learning_with_fisher.py", line 417, in <module>
+    fisher_history, results, param_sensitivity, top_params = run_continual_learning_with_fisher_analysis()
+                                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/data/ep22b035/continual_learning_with_fisher.py", line 108, in run_continual_learning_with_fisher_analysis
+    res = cl_strategy.train(experience, num_workers=4)
+  File "/home/ep22b035/.local/lib/python3.13/site-packages/avalanche/training/templates/base_sgd.py", line 213, in train
+    super().train(experiences, eval_streams, **kwargs)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ep22b035/.local/lib/python3.13/site-packages/avalanche/training/templates/base.py", line 163, in train
+    self._train_exp(self.experience, eval_streams, **kwargs)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ep22b035/.local/lib/python3.13/site-packages/avalanche/training/templates/base_sgd.py", line 339, in _train_exp
+    self.training_epoch(**kwargs)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/home/ep22b035/.local/lib/python3.13/site-packages/avalanche/training/templates/update_type/sgd_update.py", line 46, in training_epoch
+    self._after_training_iteration(**kwargs)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/home/ep22b035/.local/lib/python3.13/site-packages/avalanche/training/templates/base_sgd.py", line 545, in _after_training_iteration
+    trigger_plugins(self, "after_training_iteration", **kwargs)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ep22b035/.local/lib/python3.13/site-packages/avalanche/training/utils.py", line 75, in trigger_plugins
+    getattr(p, event)(strategy, **kwargs)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/ep22b035/.local/lib/python3.13/site-packages/avalanche/training/plugins/evaluation.py", line 222, in fun
+    return self._update_metrics_and_loggers(strat, item)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/ep22b035/.local/lib/python3.13/site-packages/avalanche/training/plugins/evaluation.py", line 170, in _update_metrics_and_loggers
+    getattr(logger, callback)(strategy, self._metric_values)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ep22b035/.local/lib/python3.13/site-packages/avalanche/logging/interactive_logging.py", line 133, in after_training_iteration
+    self._progress.update()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/miniconda3/lib/python3.13/site-packages/tqdm/std.py", line 1242, in update
+    self.refresh(lock_args=self.lock_args)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/miniconda3/lib/python3.13/site-packages/tqdm/std.py", line 1347, in refresh
+    self.display()
+    ~~~~~~~~~~~~^^
+  File "/opt/miniconda3/lib/python3.13/site-packages/tqdm/std.py", line 1495, in display
+    self.sp(self.__str__() if msg is None else msg)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/miniconda3/lib/python3.13/site-packages/tqdm/std.py", line 459, in print_status
+    fp_write('\r' + s + (' ' * max(last_len[0] - len_s, 0)))
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/miniconda3/lib/python3.13/site-packages/tqdm/std.py", line 452, in fp_write
+    fp.write(str(s))
+    ~~~~~~~~^^^^^^^^
+  File "/opt/miniconda3/lib/python3.13/site-packages/tqdm/utils.py", line 196, in inner
+    return func(*args, **kwargs)
+  File "/opt/miniconda3/lib/python3.13/contextlib.py", line 85, in inner
+    return func(*args, **kwds)
+  File "/home/ep22b035/.local/lib/python3.13/site-packages/wandb/sdk/lib/console_capture.py", line 168, in write_with_callbacks
+    n = orig_write(s)
+KeyboardInterrupt

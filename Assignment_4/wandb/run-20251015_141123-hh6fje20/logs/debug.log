@@ -1,0 +1,175 @@
+2025-10-15 14:11:23,073 INFO    Thread-23 :3099212 [wandb_setup.py:_flush():81] Current SDK version is 0.22.2
+2025-10-15 14:11:23,073 INFO    Thread-23 :3099212 [wandb_setup.py:_flush():81] Configure stats pid to 3099212
+2025-10-15 14:11:23,073 INFO    Thread-23 :3099212 [wandb_setup.py:_flush():81] Loading settings from /home/ep22b035/.config/wandb/settings
+2025-10-15 14:11:23,073 INFO    Thread-23 :3099212 [wandb_setup.py:_flush():81] Loading settings from /data/ep22b035/Assignment_4/wandb/settings
+2025-10-15 14:11:23,073 INFO    Thread-23 :3099212 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2025-10-15 14:11:23,073 INFO    Thread-23 :3099212 [wandb_init.py:setup_run_log_directory():705] Logging user logs to /data/ep22b035/Assignment_4/wandb/run-20251015_141123-hh6fje20/logs/debug.log
+2025-10-15 14:11:23,073 INFO    Thread-23 :3099212 [wandb_init.py:setup_run_log_directory():706] Logging internal logs to /data/ep22b035/Assignment_4/wandb/run-20251015_141123-hh6fje20/logs/debug-internal.log
+2025-10-15 14:11:23,073 INFO    Thread-23 :3099212 [wandb_init.py:monkeypatch_ipython():624] configuring jupyter hooks <wandb.sdk.wandb_init._WandbInit object at 0x7b173606a3a0>
+2025-10-15 14:11:23,074 INFO    Thread-23 :3099212 [wandb_init.py:init():832] calling init triggers
+2025-10-15 14:11:23,074 INFO    Thread-23 :3099212 [wandb_init.py:init():837] wandb.init called with sweep_config: {'conversion_job_id': 4, 'split_index': 0, 'timesteps': 1}
+config: {'_wandb': {}}
+2025-10-15 14:11:23,074 INFO    Thread-23 :3099212 [wandb_init.py:init():880] starting backend
+2025-10-15 14:11:23,325 INFO    Thread-23 :3099212 [wandb_init.py:init():883] sending inform_init request
+2025-10-15 14:11:23,367 INFO    Thread-23 :3099212 [wandb_init.py:init():891] backend started and connected
+2025-10-15 14:11:23,369 INFO    Thread-23 :3099212 [wandb_run.py:_config_callback():1392] config_cb None None {'conversion_job_id': 4, 'split_index': 0, 'timesteps': 1}
+2025-10-15 14:11:23,372 INFO    Thread-23 :3099212 [wandb_run.py:_label_probe_notebook():1330] probe notebook
+2025-10-15 14:11:23,379 INFO    Thread-23 :3099212 [wandb_init.py:init():961] updated telemetry
+2025-10-15 14:11:23,381 INFO    Thread-23 :3099212 [wandb_init.py:init():985] communicating run to backend with 90.0 second timeout
+2025-10-15 14:11:24,090 INFO    Thread-23 :3099212 [wandb_init.py:init():1036] starting run threads in backend
+2025-10-15 14:11:24,176 INFO    Thread-23 :3099212 [wandb_run.py:_console_start():2509] atexit reg
+2025-10-15 14:11:24,176 INFO    Thread-23 :3099212 [wandb_run.py:_redirect():2357] redirect: wrap_raw
+2025-10-15 14:11:24,176 INFO    Thread-23 :3099212 [wandb_run.py:_redirect():2426] Wrapping output streams.
+2025-10-15 14:11:24,177 INFO    Thread-23 :3099212 [wandb_run.py:_redirect():2449] Redirects installed.
+2025-10-15 14:11:24,179 INFO    Thread-23 :3099212 [wandb_init.py:init():1076] run started, returning control to user process
+2025-10-15 14:11:27,604 INFO    MainThread:3099212 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-10-15 14:11:27,607 ERROR   wandb-AsyncioManager-main:3099212 [service_client.py:_forward_responses():77] Error reading server response.
+Traceback (most recent call last):
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 73, in _forward_responses
+    while response := await self._read_server_response():
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 87, in _read_server_response
+    header = await self._reader.readexactly(_HEADER_BYTE_INT_LEN)
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/asyncio/streams.py", line 723, in readexactly
+    await self._wait_for_data('readexactly')
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/asyncio/streams.py", line 517, in _wait_for_data
+    await self._waiter
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/asyncio/selector_events.py", line 848, in _read_ready__data_received
+    data = self._sock.recv(self.max_size)
+ConnectionResetError: [Errno 104] Connection reset by peer
+2025-10-15 14:11:27,609 INFO    wandb-AsyncioManager-main:3099212 [mailbox.py:close():137] Closing mailbox, abandoning 1 handles.
+2025-10-15 14:11:27,609 ERROR   Thread-23 :3099212 [redirect.py:_on_write():664] [all runs] error in stderr callback
+Traceback (most recent call last):
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/tqdm/std.py", line 1181, in __iter__
+    for obj in iterable:
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/torch/utils/data/dataloader.py", line 630, in __next__
+    data = self._next_data()
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/torch/utils/data/dataloader.py", line 673, in _next_data
+    data = self._dataset_fetcher.fetch(index)  # may raise StopIteration
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/torch/utils/data/_utils/fetch.py", line 52, in fetch
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/torch/utils/data/_utils/fetch.py", line 52, in <listcomp>
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/torchvision/datasets/mnist.py", line 146, in __getitem__
+    img = self.transform(img)
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/torchvision/transforms/transforms.py", line 137, in __call__
+    return F.to_tensor(pic)
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/torchvision/transforms/functional.py", line 175, in to_tensor
+    if isinstance(img, torch.ByteTensor):
+Exception
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/wandb/sdk/lib/redirect.py", line 662, in _on_write
+    cb(written_data)
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/wandb/sdk/wandb_run.py", line 2436, in <lambda>
+    lambda data: self._console_raw_callback("stderr", data),
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/wandb/sdk/wandb_run.py", line 399, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/wandb/sdk/wandb_run.py", line 457, in wrapper_fn
+    return func(self, *args, **kwargs)
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/wandb/sdk/wandb_run.py", line 1595, in _console_raw_callback
+    self._backend.interface.publish_output_raw(name, data)
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/wandb/sdk/interface/interface.py", line 802, in publish_output_raw
+    self._publish_output_raw(o)
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/wandb/sdk/interface/interface_shared.py", line 37, in _publish_output_raw
+    self._publish(rec)
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/wandb/sdk/interface/interface_sock.py", line 43, in _publish
+    self._asyncer.run(lambda: self._client.publish(request))
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/wandb/sdk/lib/asyncio_manager.py", line 136, in run
+    return future.result()
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/concurrent/futures/_base.py", line 444, in result
+    return self.__get_result()
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/concurrent/futures/_base.py", line 389, in __get_result
+    raise self._exception
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/wandb/sdk/lib/asyncio_manager.py", line 219, in _wrap
+    return await fn()
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/asyncio/streams.py", line 387, in drain
+    await self._protocol._drain_helper()
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/asyncio/streams.py", line 190, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+2025-10-15 14:11:27,613 ERROR   Thread-23 :3099212 [redirect.py:_on_write():664] [all runs] error in stderr callback
+Traceback (most recent call last):
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/wandb/agents/pyagent.py", line 297, in _run_job
+    self._function()
+  File "/tmp/ipykernel_3099212/2441395655.py", line 53, in train
+    snn_head, vals = snn.main(
+  File "/data/ep22b035/Assignment_4/spikingjelly/activation_based/ann2snn/examples/cnn_mnist.py", line 78, in main
+    val_model = conversion(head, train_data_loader)
+  File "/data/ep22b035/Assignment_4/spikingjelly/activation_based/ann2snn/examples/cnn_mnist.py", line 106, in conversion_job
+    return model_converter(head)
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1553, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1562, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/data/ep22b035/Assignment_4/spikingjelly/activation_based/ann2snn/converter.py", line 108, in forward
+    for _, data in enumerate(tqdm(self.dataloader)):
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/tqdm/std.py", line 1181, in __iter__
+    for obj in iterable:
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/torch/utils/data/dataloader.py", line 630, in __next__
+    data = self._next_data()
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/torch/utils/data/dataloader.py", line 673, in _next_data
+    data = self._dataset_fetcher.fetch(index)  # may raise StopIteration
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/torch/utils/data/_utils/fetch.py", line 52, in fetch
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/torch/utils/data/_utils/fetch.py", line 52, in <listcomp>
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/torchvision/datasets/mnist.py", line 146, in __getitem__
+    img = self.transform(img)
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/torchvision/transforms/transforms.py", line 137, in __call__
+    return F.to_tensor(pic)
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/torchvision/transforms/functional.py", line 175, in to_tensor
+    if isinstance(img, torch.ByteTensor):
+Exception
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/wandb/sdk/lib/redirect.py", line 662, in _on_write
+    cb(written_data)
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/wandb/sdk/wandb_run.py", line 2436, in <lambda>
+    lambda data: self._console_raw_callback("stderr", data),
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/wandb/sdk/wandb_run.py", line 399, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/wandb/sdk/wandb_run.py", line 457, in wrapper_fn
+    return func(self, *args, **kwargs)
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/wandb/sdk/wandb_run.py", line 1595, in _console_raw_callback
+    self._backend.interface.publish_output_raw(name, data)
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/wandb/sdk/interface/interface.py", line 802, in publish_output_raw
+    self._publish_output_raw(o)
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/wandb/sdk/interface/interface_shared.py", line 37, in _publish_output_raw
+    self._publish(rec)
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/wandb/sdk/interface/interface_sock.py", line 43, in _publish
+    self._asyncer.run(lambda: self._client.publish(request))
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/wandb/sdk/lib/asyncio_manager.py", line 136, in run
+    return future.result()
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/concurrent/futures/_base.py", line 444, in result
+    return self.__get_result()
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/concurrent/futures/_base.py", line 389, in __get_result
+    raise self._exception
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/wandb/sdk/lib/asyncio_manager.py", line 219, in _wrap
+    return await fn()
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/asyncio/streams.py", line 375, in drain
+    raise exc
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 73, in _forward_responses
+    while response := await self._read_server_response():
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/site-packages/wandb/sdk/lib/service/service_client.py", line 87, in _read_server_response
+    header = await self._reader.readexactly(_HEADER_BYTE_INT_LEN)
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/asyncio/streams.py", line 723, in readexactly
+    await self._wait_for_data('readexactly')
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/asyncio/streams.py", line 517, in _wait_for_data
+    await self._waiter
+  File "/home/ep22b035/.conda/envs/nmj/lib/python3.8/asyncio/selector_events.py", line 848, in _read_ready__data_received
+    data = self._sock.recv(self.max_size)
+ConnectionResetError: [Errno 104] Connection reset by peer
+2025-10-15 14:14:47,454 INFO    MainThread:3099212 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-10-15 14:14:47,454 INFO    MainThread:3099212 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend

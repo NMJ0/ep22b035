@@ -1,0 +1,23 @@
+2025-10-09 21:40:01,797 INFO    MainThread:1293262 [wandb_setup.py:_flush():81] Current SDK version is 0.22.1
+2025-10-09 21:40:01,797 INFO    MainThread:1293262 [wandb_setup.py:_flush():81] Configure stats pid to 1293262
+2025-10-09 21:40:01,798 INFO    MainThread:1293262 [wandb_setup.py:_flush():81] Loading settings from /home/ep22b035/.config/wandb/settings
+2025-10-09 21:40:01,798 INFO    MainThread:1293262 [wandb_setup.py:_flush():81] Loading settings from /data/ep22b035/wandb/settings
+2025-10-09 21:40:01,798 INFO    MainThread:1293262 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2025-10-09 21:40:01,798 INFO    MainThread:1293262 [wandb_init.py:setup_run_log_directory():705] Logging user logs to /data/ep22b035/wandb/run-20251009_214001-hv598jgf/logs/debug.log
+2025-10-09 21:40:01,798 INFO    MainThread:1293262 [wandb_init.py:setup_run_log_directory():706] Logging internal logs to /data/ep22b035/wandb/run-20251009_214001-hv598jgf/logs/debug-internal.log
+2025-10-09 21:40:01,798 INFO    MainThread:1293262 [wandb_init.py:init():832] calling init triggers
+2025-10-09 21:40:01,798 INFO    MainThread:1293262 [wandb_init.py:init():837] wandb.init called with sweep_config: {}
+config: {'_wandb': {'code_path': 'code/avalanche_tut_1.py'}}
+2025-10-09 21:40:01,798 INFO    MainThread:1293262 [wandb_init.py:init():880] starting backend
+2025-10-09 21:40:02,002 INFO    MainThread:1293262 [wandb_init.py:init():883] sending inform_init request
+2025-10-09 21:40:02,005 INFO    MainThread:1293262 [wandb_init.py:init():891] backend started and connected
+2025-10-09 21:40:02,006 INFO    MainThread:1293262 [wandb_init.py:init():961] updated telemetry
+2025-10-09 21:40:02,007 INFO    MainThread:1293262 [wandb_init.py:init():985] communicating run to backend with 90.0 second timeout
+2025-10-09 21:40:03,118 INFO    MainThread:1293262 [wandb_init.py:init():1036] starting run threads in backend
+2025-10-09 21:40:03,203 INFO    MainThread:1293262 [wandb_run.py:_console_start():2506] atexit reg
+2025-10-09 21:40:03,203 INFO    MainThread:1293262 [wandb_run.py:_redirect():2354] redirect: wrap_raw
+2025-10-09 21:40:03,203 INFO    MainThread:1293262 [wandb_run.py:_redirect():2423] Wrapping output streams.
+2025-10-09 21:40:03,203 INFO    MainThread:1293262 [wandb_run.py:_redirect():2446] Redirects installed.
+2025-10-09 21:40:03,206 INFO    MainThread:1293262 [wandb_init.py:init():1076] run started, returning control to user process
+2025-10-09 21:43:25,426 INFO    wandb-AsyncioManager-main:1293262 [service_client.py:_forward_responses():80] Reached EOF.
+2025-10-09 21:43:25,426 INFO    wandb-AsyncioManager-main:1293262 [mailbox.py:close():137] Closing mailbox, abandoning 1 handles.

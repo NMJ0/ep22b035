@@ -1,0 +1,110 @@
+{
+ "cells": [
+  {
+   "cell_type": "markdown",
+   "id": "30d3fb40",
+   "metadata": {},
+   "source": [
+    "### TASK -1 "
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 2,
+   "id": "36bc1546",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "import torch\n",
+    "import torchvision\n",
+    "import torch.nn as nn\n",
+    "import spikingjelly\n",
+    "from spikingjelly.activation_based import ann2snn\n",
+    "from tqdm import tqdm\n",
+    "from spikingjelly.activation_based.ann2snn.examples import cnn_mnist as snn \n",
+    "from spikingjelly.activation_based.ann2snn.sample_models import mnist_cnn\n",
+    "import numpy as np\n",
+    "import matplotlib.pyplot as plt\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 3,
+   "id": "fedb731b",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "CNN(\n",
+      "  (network): Sequential(\n",
+      "    (0): Conv2d(1, 32, kernel_size=(3, 3), stride=(1, 1))\n",
+      "    (1): BatchNorm2d(32, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)\n",
+      "    (2): ReLU()\n",
+      "    (3): AvgPool2d(kernel_size=2, stride=2, padding=0)\n",
+      "    (4): Conv2d(32, 32, kernel_size=(3, 3), stride=(1, 1))\n",
+      "    (5): BatchNorm2d(32, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)\n",
+      "    (6): ReLU()\n",
+      "    (7): AvgPool2d(kernel_size=2, stride=2, padding=0)\n",
+      "    (8): Conv2d(32, 32, kernel_size=(3, 3), stride=(1, 1))\n",
+      "    (9): BatchNorm2d(32, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)\n",
+      "    (10): ReLU()\n",
+      "    (11): AvgPool2d(kernel_size=2, stride=2, padding=0)\n",
+      "    (12): Flatten(start_dim=1, end_dim=-1)\n",
+      "    (13): Linear(in_features=32, out_features=10, bias=True)\n",
+      "  )\n",
+      ")\n"
+     ]
+    },
+    {
+     "name": "stderr",
+     "output_type": "stream",
+     "text": [
+      "/tmp/ipykernel_920595/2931338279.py:15: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.\n",
+      "  model.load_state_dict(torch.load('SJ-mnist-cnn_model-sample.pth'))\n"
+     ]
+    }
+   ],
+   "source": [
+    "# set Hyperparameters\n",
+    "snn.hyperparameters.T = 20\n",
+    "snn.hyperparameters.batch_size = 100\n",
+    "\n",
+    "device = 'cuda' # use 'cpu' if CUDA not available\n",
+    "download_dataset = True # downloads MNIST\n",
+    "dataset_dir = './spikingjelly/datasets/mnist'\n",
+    "download_model = False # downloads a 3 layer CNN classifier\n",
+    "\n",
+    "if download_model:\n",
+    "        print('Downloading SJ-mnist-cnn_model-sample.pth...')\n",
+    "        ann2snn.download_url(\"https://ndownloader.figshare.com/files/34960191\", './SJ-mnist-cnn_model-sample.pth')\n",
+    "\n",
+    "model = mnist_cnn.CNN().to(device)\n",
+    "model.load_state_dict(torch.load('SJ-mnist-cnn_model-sample.pth'))\n",
+    "print(model)"
+   ]
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "nmj",
+   "language": "python",
+   "name": "python3"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.8.20"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}

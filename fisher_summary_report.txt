@@ -1,0 +1,50 @@
+================================================================================
+FISHER INFORMATION MATRIX ANALYSIS REPORT
+================================================================================
+
+📋 OVERVIEW
+--------------------
+Number of experiences analyzed: 5
+Total parameters tracked: 4
+
+📈 PARAMETER IMPORTANCE EVOLUTION
+----------------------------------------
+Experience 0:
+  Average Fisher Information: 5.43e-03
+  Maximum Fisher Information: 2.34e-01
+Experience 1:
+  Average Fisher Information: 3.41e-03
+  Maximum Fisher Information: 1.61e-01
+Experience 2:
+  Average Fisher Information: 8.99e-03
+  Maximum Fisher Information: 3.51e-01
+Experience 3:
+  Average Fisher Information: 5.18e-03
+  Maximum Fisher Information: 2.66e-01
+Experience 4:
+  Average Fisher Information: 1.03e-02
+  Maximum Fisher Information: 5.41e-01
+
+🏆 TOP 10 MOST IMPORTANT PARAMETERS
+---------------------------------------------
+ 1. classifier.bias                                    | Avg Fisher: 2.35e-02
+ 2. classifier.weight                                  | Avg Fisher: 3.03e-03
+ 3. features.0.bias                                    | Avg Fisher: 8.19e-05
+ 4. features.0.weight                                  | Avg Fisher: 7.49e-05
+
+🔄 TOP 10 MOST SENSITIVE PARAMETERS
+------------------------------------------
+ 1. classifier.bias                          | Volatility: 1.07e+00 | Avg Change: 5.19e-01
+ 2. features.0.weight                        | Volatility: 9.07e-01 | Avg Change: 3.30e-01
+ 3. features.0.bias                          | Volatility: 8.74e-01 | Avg Change: 3.56e-01
+ 4. classifier.weight                        | Volatility: 6.82e-01 | Avg Change: 8.70e-02
+
+💡 KEY INSIGHTS
+--------------------
+• Overall Fisher Information mean: 1.13e-04
+• Overall Fisher Information std: 1.72e-03
+• Most volatile parameter: classifier.bias
+• Most stable parameter: classifier.weight
+• Largest parameter importance change: 1 -> 2 (163.5%)
+
+================================================================================

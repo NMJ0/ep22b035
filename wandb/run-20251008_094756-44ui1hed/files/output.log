@@ -1,0 +1,278 @@
+/home/ep22b035/.local/lib/python3.13/site-packages/avalanche/training/templates/base.py:468: PositionalArgumentsDeprecatedWarning: Avalanche is transitioning to strategy constructors that accept named (keyword) arguments only. This is done to ensure that there is no confusion regarding the meaning of each argument (strategies can have many arguments). Your are passing 3 positional arguments to the Naive.__init__ method. Consider passing them as names arguments. The ability to pass positional arguments will be removed in the future.
+  warnings.warn(error_str, category=PositionalArgumentsDeprecatedWarning)
+-- >> Start of training phase << --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 198/198 [00:02<00:00, 85.40it/s]
+Epoch 0 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9927
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 198/198 [00:01<00:00, 99.73it/s]
+Epoch 1 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9993
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 198/198 [00:02<00:00, 88.67it/s]
+Epoch 2 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9988
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 198/198 [00:02<00:00, 91.52it/s]
+Epoch 3 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9992
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 198/198 [00:02<00:00, 89.46it/s]
+Epoch 4 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9998
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 198/198 [00:02<00:00, 93.88it/s]
+Epoch 5 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9996
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 198/198 [00:02<00:00, 87.83it/s]
+Epoch 6 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9997
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 198/198 [00:01<00:00, 101.49it/s]
+Epoch 7 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9999
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 198/198 [00:02<00:00, 95.98it/s]
+Epoch 8 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9996
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 198/198 [00:01<00:00, 101.23it/s]
+Epoch 9 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9995
+-- >> End of training phase << --
+-- >> Start of eval phase << --
+-- Starting eval on experience 0 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 17/17 [00:00<00:00, 78.18it/s]
+> Eval on experience 0 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp000 = 0.9995
+-- Starting eval on experience 1 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 16/16 [00:00<00:00, 82.91it/s]
+> Eval on experience 1 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp001 = 0.0000
+-- Starting eval on experience 2 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 15/15 [00:00<00:00, 82.57it/s]
+> Eval on experience 2 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp002 = 0.0000
+-- Starting eval on experience 3 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 16/16 [00:00<00:00, 73.04it/s]
+> Eval on experience 3 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp003 = 0.0000
+-- Starting eval on experience 4 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 16/16 [00:00<00:00, 73.40it/s]
+> Eval on experience 4 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp004 = 0.0000
+-- >> End of eval phase << --
+	Top1_Acc_Stream/eval_phase/test_stream/Task000 = 0.2114
+-- >> Start of training phase << --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 189/189 [00:02<00:00, 88.46it/s]
+Epoch 0 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9399
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 189/189 [00:02<00:00, 93.61it/s]
+Epoch 1 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9829
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 189/189 [00:02<00:00, 89.43it/s]
+Epoch 2 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9897
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 189/189 [00:02<00:00, 85.29it/s]
+Epoch 3 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9929
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 189/189 [00:01<00:00, 99.80it/s]
+Epoch 4 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9950
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 189/189 [00:01<00:00, 96.90it/s]
+Epoch 5 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9963
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 189/189 [00:02<00:00, 86.91it/s]
+Epoch 6 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9974
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 189/189 [00:01<00:00, 97.76it/s]
+Epoch 7 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9971
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 189/189 [00:02<00:00, 86.13it/s]
+Epoch 8 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9974
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 189/189 [00:01<00:00, 105.31it/s]
+Epoch 9 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9993
+-- >> End of training phase << --
+-- >> Start of eval phase << --
+-- Starting eval on experience 0 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 17/17 [00:00<00:00, 79.26it/s]
+> Eval on experience 0 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp000 = 0.0000
+-- Starting eval on experience 1 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 16/16 [00:00<00:00, 77.61it/s]
+> Eval on experience 1 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp001 = 0.9971
+-- Starting eval on experience 2 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 15/15 [00:00<00:00, 67.08it/s]
+> Eval on experience 2 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp002 = 0.0000
+-- Starting eval on experience 3 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 16/16 [00:00<00:00, 64.66it/s]
+> Eval on experience 3 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp003 = 0.0000
+-- Starting eval on experience 4 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 16/16 [00:00<00:00, 72.62it/s]
+> Eval on experience 4 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp004 = 0.0000
+-- >> End of eval phase << --
+	Top1_Acc_Stream/eval_phase/test_stream/Task000 = 0.2036
+-- >> Start of training phase << --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 176/176 [00:01<00:00, 96.90it/s]
+Epoch 0 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.8952
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 176/176 [00:01<00:00, 102.33it/s]
+Epoch 1 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9946
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 176/176 [00:01<00:00, 94.24it/s]
+Epoch 2 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9957
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 176/176 [00:01<00:00, 91.30it/s]
+Epoch 3 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9983
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 176/176 [00:01<00:00, 103.32it/s]
+Epoch 4 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9988
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 176/176 [00:01<00:00, 97.69it/s]
+Epoch 5 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9992
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 176/176 [00:01<00:00, 95.77it/s]
+Epoch 6 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9996
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 176/176 [00:01<00:00, 90.22it/s]
+Epoch 7 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9998
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 176/176 [00:01<00:00, 96.20it/s]
+Epoch 8 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9998
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 176/176 [00:01<00:00, 93.85it/s]
+Epoch 9 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9998
+-- >> End of training phase << --
+-- >> Start of eval phase << --
+-- Starting eval on experience 0 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 17/17 [00:00<00:00, 70.75it/s]
+> Eval on experience 0 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp000 = 0.0000
+-- Starting eval on experience 1 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 16/16 [00:00<00:00, 66.57it/s]
+> Eval on experience 1 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp001 = 0.0000
+-- Starting eval on experience 2 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 15/15 [00:00<00:00, 70.87it/s]
+> Eval on experience 2 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp002 = 0.9989
+-- Starting eval on experience 3 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 16/16 [00:00<00:00, 80.12it/s]
+> Eval on experience 3 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp003 = 0.0000
+-- Starting eval on experience 4 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 16/16 [00:00<00:00, 78.14it/s]
+> Eval on experience 4 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp004 = 0.0000
+-- >> End of eval phase << --
+	Top1_Acc_Stream/eval_phase/test_stream/Task000 = 0.1872
+-- >> Start of training phase << --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 191/191 [00:02<00:00, 93.00it/s]
+Epoch 0 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.8972
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 191/191 [00:02<00:00, 94.12it/s]
+Epoch 1 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9985
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 191/191 [00:02<00:00, 94.65it/s]
+Epoch 2 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9993
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 191/191 [00:02<00:00, 91.47it/s]
+Epoch 3 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9998
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 191/191 [00:02<00:00, 86.99it/s]
+Epoch 4 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9997
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 191/191 [00:02<00:00, 94.73it/s]
+Epoch 5 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9999
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 191/191 [00:02<00:00, 89.11it/s]
+Epoch 6 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9999
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 191/191 [00:01<00:00, 101.77it/s]
+Epoch 7 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 1.0000
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 191/191 [00:02<00:00, 87.86it/s]
+Epoch 8 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 1.0000
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 191/191 [00:02<00:00, 93.70it/s]
+Epoch 9 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 1.0000
+-- >> End of training phase << --
+-- >> Start of eval phase << --
+-- Starting eval on experience 0 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 17/17 [00:00<00:00, 65.50it/s]
+> Eval on experience 0 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp000 = 0.0000
+-- Starting eval on experience 1 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 16/16 [00:00<00:00, 73.76it/s]
+> Eval on experience 1 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp001 = 0.0000
+-- Starting eval on experience 2 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 15/15 [00:00<00:00, 74.69it/s]
+> Eval on experience 2 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp002 = 0.0000
+-- Starting eval on experience 3 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 16/16 [00:00<00:00, 78.42it/s]
+> Eval on experience 3 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp003 = 0.9985
+-- Starting eval on experience 4 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 16/16 [00:00<00:00, 81.33it/s]
+> Eval on experience 4 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp004 = 0.0000
+-- >> End of eval phase << --
+	Top1_Acc_Stream/eval_phase/test_stream/Task000 = 0.1983
+-- >> Start of training phase << --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 185/185 [00:02<00:00, 83.09it/s]
+Epoch 0 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.8620
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 185/185 [00:02<00:00, 88.42it/s]
+Epoch 1 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9836
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 185/185 [00:01<00:00, 94.99it/s]
+Epoch 2 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9862
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 185/185 [00:01<00:00, 100.55it/s]
+Epoch 3 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9891
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 185/185 [00:01<00:00, 94.08it/s]
+Epoch 4 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9914
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 185/185 [00:02<00:00, 86.95it/s]
+Epoch 5 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9922
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 185/185 [00:01<00:00, 93.14it/s]
+Epoch 6 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9939
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 185/185 [00:02<00:00, 87.80it/s]
+Epoch 7 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9942
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 185/185 [00:02<00:00, 91.90it/s]
+Epoch 8 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9945
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 185/185 [00:01<00:00, 95.30it/s]
+Epoch 9 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9944
+-- >> End of training phase << --
+-- >> Start of eval phase << --
+-- Starting eval on experience 0 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 17/17 [00:00<00:00, 68.78it/s]
+> Eval on experience 0 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp000 = 0.0000
+-- Starting eval on experience 1 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 16/16 [00:00<00:00, 71.40it/s]
+> Eval on experience 1 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp001 = 0.0000
+-- Starting eval on experience 2 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 15/15 [00:00<00:00, 74.24it/s]
+> Eval on experience 2 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp002 = 0.0000
+-- Starting eval on experience 3 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 16/16 [00:00<00:00, 72.62it/s]
+> Eval on experience 3 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp003 = 0.0000
+-- Starting eval on experience 4 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 16/16 [00:00<00:00, 81.49it/s]
+> Eval on experience 4 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp004 = 0.9894
+-- >> End of eval phase << --
+	Top1_Acc_Stream/eval_phase/test_stream/Task000 = 0.1962
+{'Top1_Acc_Epoch/train_phase/train_stream/Task000': 0.994406779661017, 'Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp000': 0.0, 'Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp001': 0.0, 'Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp002': 0.0, 'Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp003': 0.0, 'Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp004': 0.989409984871407, 'Top1_Acc_Stream/eval_phase/test_stream/Task000': 0.1962}

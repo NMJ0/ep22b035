@@ -1,0 +1,394 @@
+/home/ep22b035/.local/lib/python3.13/site-packages/avalanche/training/templates/base.py:468: PositionalArgumentsDeprecatedWarning: Avalanche is transitioning to strategy constructors that accept named (keyword) arguments only. This is done to ensure that there is no confusion regarding the meaning of each argument (strategies can have many arguments). Your are passing 3 positional arguments to the Naive.__init__ method. Consider passing them as names arguments. The ability to pass positional arguments will be removed in the future.
+  warnings.warn(error_str, category=PositionalArgumentsDeprecatedWarning)
+Starting experiment...
+Start of experience:  0
+Current Classes:  [0, 1]
+-- >> Start of training phase << --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 26/26 [00:00<00:00, 48.84it/s]
+Epoch 0 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.8177
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 1.0000
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 26/26 [00:00<00:00, 58.04it/s]
+Epoch 1 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9946
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9818
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 26/26 [00:00<00:00, 55.20it/s]
+Epoch 2 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9955
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9879
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 26/26 [00:00<00:00, 59.52it/s]
+Epoch 3 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9964
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 1.0000
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 26/26 [00:00<00:00, 56.58it/s]
+Epoch 4 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9965
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 1.0000
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 26/26 [00:00<00:00, 58.82it/s]
+Epoch 5 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9967
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 1.0000
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 26/26 [00:00<00:00, 40.30it/s]
+Epoch 6 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9970
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 1.0000
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 26/26 [00:00<00:00, 51.37it/s]
+Epoch 7 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9970
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 1.0000
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 26/26 [00:00<00:00, 63.50it/s]
+Epoch 8 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9976
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 1.0000
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 26/26 [00:00<00:00, 62.16it/s]
+Epoch 9 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9969
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 1.0000
+-- >> End of training phase << --
+Training completed
+Computing accuracy on the whole test set
+-- >> Start of eval phase << --
+-- Starting eval on experience 0 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 22/22 [00:00<00:00, 90.84it/s]
+> Eval on experience 0 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp000 = 0.9991
+-- Starting eval on experience 1 (Task 0) from test stream --
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 21/21 [00:00<00:00, 101.63it/s]
+> Eval on experience 1 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp001 = 0.0000
+-- Starting eval on experience 2 (Task 0) from test stream --
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 19/19 [00:00<00:00, 103.37it/s]
+> Eval on experience 2 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp002 = 0.0000
+-- Starting eval on experience 3 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:00<00:00, 95.95it/s]
+> Eval on experience 3 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp003 = 0.0000
+-- Starting eval on experience 4 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:00<00:00, 88.83it/s]
+> Eval on experience 4 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp004 = 0.0000
+-- >> End of eval phase << --
+	Top1_Acc_Stream/eval_phase/test_stream/Task000 = 0.2113
+Computing Fisher Information
+Computing Empirical Fisher Information for 200 samples...
+Processed 100/200 samples...
+Processed 200/200 samples...
+Empirical Fisher Information computed successfully for 200 samples!
+Param: features.0.weight, Fisher Info Mean: 0.000001
+Param: features.0.bias, Fisher Info Mean: 0.000001
+Param: classifier.weight, Fisher Info Mean: 0.000028
+Param: classifier.bias, Fisher Info Mean: 0.000129
+Start of experience:  1
+Current Classes:  [2, 3]
+-- >> Start of training phase << --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:00<00:00, 56.89it/s]
+Epoch 0 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.4596
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9438
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:00<00:00, 57.29it/s]
+Epoch 1 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9318
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9213
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:00<00:00, 59.28it/s]
+Epoch 2 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9459
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9438
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:00<00:00, 39.49it/s]
+Epoch 3 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9495
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9326
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:00<00:00, 58.17it/s]
+Epoch 4 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9538
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9326
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:00<00:00, 59.05it/s]
+Epoch 5 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9581
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9663
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:00<00:00, 61.75it/s]
+Epoch 6 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9591
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9888
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:00<00:00, 56.29it/s]
+Epoch 7 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9604
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9775
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:00<00:00, 58.59it/s]
+Epoch 8 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9617
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9663
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:00<00:00, 53.27it/s]
+Epoch 9 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9632
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9775
+-- >> End of training phase << --
+Training completed
+Computing accuracy on the whole test set
+-- >> Start of eval phase << --
+-- Starting eval on experience 0 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 22/22 [00:00<00:00, 97.10it/s]
+> Eval on experience 0 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp000 = 0.0000
+-- Starting eval on experience 1 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 21/21 [00:00<00:00, 83.69it/s]
+> Eval on experience 1 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp001 = 0.9721
+-- Starting eval on experience 2 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 19/19 [00:00<00:00, 86.66it/s]
+> Eval on experience 2 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp002 = 0.0000
+-- Starting eval on experience 3 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:00<00:00, 86.81it/s]
+> Eval on experience 3 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp003 = 0.0000
+-- Starting eval on experience 4 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:00<00:00, 88.55it/s]
+> Eval on experience 4 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp004 = 0.0000
+-- >> End of eval phase << --
+	Top1_Acc_Stream/eval_phase/test_stream/Task000 = 0.1985
+Computing Fisher Information
+Computing Empirical Fisher Information for 200 samples...
+Processed 100/200 samples...
+Processed 200/200 samples...
+Empirical Fisher Information computed successfully for 200 samples!
+Param: features.0.weight, Fisher Info Mean: 0.000027
+Param: features.0.bias, Fisher Info Mean: 0.000028
+Param: classifier.weight, Fisher Info Mean: 0.000739
+Param: classifier.bias, Fisher Info Mean: 0.002736
+Start of experience:  2
+Current Classes:  [4, 5]
+-- >> Start of training phase << --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 23/23 [00:00<00:00, 51.15it/s]
+Epoch 0 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.2943
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.8783
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 23/23 [00:00<00:00, 50.87it/s]
+Epoch 1 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9310
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9696
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 23/23 [00:00<00:00, 37.71it/s]
+Epoch 2 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9572
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9430
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 23/23 [00:00<00:00, 54.05it/s]
+Epoch 3 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9640
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9582
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 23/23 [00:00<00:00, 56.21it/s]
+Epoch 4 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9713
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9658
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 23/23 [00:00<00:00, 56.86it/s]
+Epoch 5 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9758
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9734
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 23/23 [00:00<00:00, 53.08it/s]
+Epoch 6 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9770
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9772
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 23/23 [00:00<00:00, 52.27it/s]
+Epoch 7 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9793
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9734
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 23/23 [00:00<00:00, 55.58it/s]
+Epoch 8 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9798
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9696
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 23/23 [00:00<00:00, 53.12it/s]
+Epoch 9 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9820
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9886
+-- >> End of training phase << --
+Training completed
+Computing accuracy on the whole test set
+-- >> Start of eval phase << --
+-- Starting eval on experience 0 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 22/22 [00:00<00:00, 90.34it/s]
+> Eval on experience 0 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp000 = 0.0000
+-- Starting eval on experience 1 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 21/21 [00:00<00:00, 97.47it/s]
+> Eval on experience 1 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp001 = 0.0000
+-- Starting eval on experience 2 (Task 0) from test stream --
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 19/19 [00:00<00:00, 101.97it/s]
+> Eval on experience 2 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp002 = 0.9888
+-- Starting eval on experience 3 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:00<00:00, 90.49it/s]
+> Eval on experience 3 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp003 = 0.0000
+-- Starting eval on experience 4 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:00<00:00, 92.28it/s]
+> Eval on experience 4 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp004 = 0.0000
+-- >> End of eval phase << --
+	Top1_Acc_Stream/eval_phase/test_stream/Task000 = 0.1853
+Computing Fisher Information
+Computing Empirical Fisher Information for 200 samples...
+Processed 100/200 samples...
+Processed 200/200 samples...
+Empirical Fisher Information computed successfully for 200 samples!
+Param: features.0.weight, Fisher Info Mean: 0.000014
+Param: features.0.bias, Fisher Info Mean: 0.000020
+Param: classifier.weight, Fisher Info Mean: 0.000316
+Param: classifier.bias, Fisher Info Mean: 0.001796
+Start of experience:  3
+Current Classes:  [6, 7]
+-- >> Start of training phase << --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:00<00:00, 61.31it/s]
+Epoch 0 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.3607
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9563
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:00<00:00, 40.59it/s]
+Epoch 1 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9866
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 1.0000
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:00<00:00, 57.11it/s]
+Epoch 2 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9918
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 1.0000
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:00<00:00, 59.32it/s]
+Epoch 3 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9928
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9891
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:00<00:00, 57.90it/s]
+Epoch 4 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9935
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9945
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:00<00:00, 53.16it/s]
+Epoch 5 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9931
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9945
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:00<00:00, 55.82it/s]
+Epoch 6 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9943
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9945
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:00<00:00, 57.59it/s]
+Epoch 7 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9949
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 1.0000
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:00<00:00, 61.54it/s]
+Epoch 8 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9955
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9945
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:00<00:00, 40.93it/s]
+Epoch 9 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9959
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9945
+-- >> End of training phase << --
+Training completed
+Computing accuracy on the whole test set
+-- >> Start of eval phase << --
+-- Starting eval on experience 0 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 22/22 [00:00<00:00, 98.16it/s]
+> Eval on experience 0 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp000 = 0.0000
+-- Starting eval on experience 1 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 21/21 [00:00<00:00, 86.35it/s]
+> Eval on experience 1 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp001 = 0.0000
+-- Starting eval on experience 2 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 19/19 [00:00<00:00, 86.73it/s]
+> Eval on experience 2 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp002 = 0.0000
+-- Starting eval on experience 3 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:00<00:00, 91.13it/s]
+> Eval on experience 3 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp003 = 0.9919
+-- Starting eval on experience 4 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:00<00:00, 98.10it/s]
+> Eval on experience 4 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp004 = 0.0000
+-- >> End of eval phase << --
+	Top1_Acc_Stream/eval_phase/test_stream/Task000 = 0.1970
+Computing Fisher Information
+Computing Empirical Fisher Information for 200 samples...
+Processed 100/200 samples...
+Processed 200/200 samples...
+Empirical Fisher Information computed successfully for 200 samples!
+Param: features.0.weight, Fisher Info Mean: 0.000018
+Param: features.0.bias, Fisher Info Mean: 0.000011
+Param: classifier.weight, Fisher Info Mean: 0.000570
+Param: classifier.bias, Fisher Info Mean: 0.001056
+Start of experience:  4
+Current Classes:  [8, 9]
+-- >> Start of training phase << --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:00<00:00, 54.91it/s]
+Epoch 0 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.2535
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.8167
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:00<00:00, 60.14it/s]
+Epoch 1 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.8895
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9067
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:00<00:00, 53.13it/s]
+Epoch 2 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9283
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9400
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:00<00:00, 55.07it/s]
+Epoch 3 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9436
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9333
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:00<00:00, 51.63it/s]
+Epoch 4 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9503
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9533
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:00<00:00, 53.96it/s]
+Epoch 5 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9573
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9767
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:00<00:00, 52.03it/s]
+Epoch 6 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9583
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9533
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:00<00:00, 36.78it/s]
+Epoch 7 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9616
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9667
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:00<00:00, 56.39it/s]
+Epoch 8 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9633
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9733
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:00<00:00, 54.35it/s]
+Epoch 9 ended.
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9647
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9767
+-- >> End of training phase << --
+Training completed
+Computing accuracy on the whole test set
+-- >> Start of eval phase << --
+-- Starting eval on experience 0 (Task 0) from test stream --
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 22/22 [00:00<00:00, 103.25it/s]
+> Eval on experience 0 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp000 = 0.0000
+-- Starting eval on experience 1 (Task 0) from test stream --
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 21/21 [00:00<00:00, 107.59it/s]
+> Eval on experience 1 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp001 = 0.0000
+-- Starting eval on experience 2 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 19/19 [00:00<00:00, 84.22it/s]
+> Eval on experience 2 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp002 = 0.0000
+-- Starting eval on experience 3 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:00<00:00, 80.57it/s]
+> Eval on experience 3 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp003 = 0.0010
+-- Starting eval on experience 4 (Task 0) from test stream --
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:00<00:00, 90.11it/s]
+> Eval on experience 4 (Task 0) from test stream ended.
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp004 = 0.9697
+-- >> End of eval phase << --
+	Top1_Acc_Stream/eval_phase/test_stream/Task000 = 0.1925
+Computing Fisher Information
+Computing Empirical Fisher Information for 200 samples...
+Processed 100/200 samples...
+Processed 200/200 samples...
+Empirical Fisher Information computed successfully for 200 samples!
+Param: features.0.weight, Fisher Info Mean: 0.000034
+Param: features.0.bias, Fisher Info Mean: 0.000030
+Param: classifier.weight, Fisher Info Mean: 0.000996
+Param: classifier.bias, Fisher Info Mean: 0.003286
+Model saved as final_splitmnist_model.pth

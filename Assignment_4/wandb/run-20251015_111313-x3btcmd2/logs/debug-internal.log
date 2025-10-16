@@ -1,0 +1,12 @@
+{"time":"2025-10-15T11:13:13.301282605+05:30","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-15T11:13:13.700249759+05:30","level":"INFO","msg":"stream: created new stream","id":"x3btcmd2"}
+{"time":"2025-10-15T11:13:13.7003379+05:30","level":"INFO","msg":"handler: started","stream_id":"x3btcmd2"}
+{"time":"2025-10-15T11:13:13.700426942+05:30","level":"INFO","msg":"stream: started","id":"x3btcmd2"}
+{"time":"2025-10-15T11:13:13.700458556+05:30","level":"INFO","msg":"writer: started","stream_id":"x3btcmd2"}
+{"time":"2025-10-15T11:13:13.700481099+05:30","level":"INFO","msg":"sender: started","stream_id":"x3btcmd2"}
+{"time":"2025-10-15T11:14:23.285917013+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.004312232}],"total_operations":1}}
+{"time":"2025-10-15T11:14:24.352624791+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-15T11:14:24.702918002+05:30","level":"INFO","msg":"stream: closing","id":"x3btcmd2"}
+{"time":"2025-10-15T11:14:24.702948145+05:30","level":"INFO","msg":"handler: closed","stream_id":"x3btcmd2"}
+{"time":"2025-10-15T11:14:24.70308619+05:30","level":"INFO","msg":"sender: closed","stream_id":"x3btcmd2"}
+{"time":"2025-10-15T11:14:24.703108222+05:30","level":"INFO","msg":"stream: closed","id":"x3btcmd2"}

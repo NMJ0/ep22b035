@@ -1,0 +1,19 @@
+{"time":"2025-10-08T09:47:56.660768602+05:30","level":"INFO","msg":"stream: starting","core version":"0.22.1"}
+{"time":"2025-10-08T09:47:57.058087628+05:30","level":"INFO","msg":"stream: created new stream","id":"44ui1hed"}
+{"time":"2025-10-08T09:47:57.05817143+05:30","level":"INFO","msg":"handler: started","stream_id":"44ui1hed"}
+{"time":"2025-10-08T09:47:57.058438237+05:30","level":"INFO","msg":"stream: started","id":"44ui1hed"}
+{"time":"2025-10-08T09:47:57.058474438+05:30","level":"INFO","msg":"writer: started","stream_id":"44ui1hed"}
+{"time":"2025-10-08T09:47:57.058536089+05:30","level":"INFO","msg":"sender: started","stream_id":"44ui1hed"}
+{"time":"2025-10-08T09:47:57.577426919+05:30","level":"ERROR","msg":"error generating diff","error":"exit status 128"}
+{"time":"2025-10-08T09:47:57.580366184+05:30","level":"ERROR","msg":"error getting latest commit","error":"exit status 128"}
+{"time":"2025-10-08T09:48:27.985463056+05:30","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":3205}
+{"time":"2025-10-08T09:48:27.992960332+05:30","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":1}
+{"time":"2025-10-08T09:49:28.029981259+05:30","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":9693}
+{"time":"2025-10-08T09:49:28.076667158+05:30","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":6}
+{"time":"2025-10-08T09:49:43.050098301+05:30","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":11278}
+{"time":"2025-10-08T09:49:43.053592381+05:30","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":1}
+{"time":"2025-10-08T09:49:44.282905074+05:30","level":"INFO","msg":"stream: closing","id":"44ui1hed"}
+{"time":"2025-10-08T09:49:45.97696932+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-08T09:49:46.334932211+05:30","level":"INFO","msg":"handler: closed","stream_id":"44ui1hed"}
+{"time":"2025-10-08T09:49:46.335084491+05:30","level":"INFO","msg":"sender: closed","stream_id":"44ui1hed"}
+{"time":"2025-10-08T09:49:46.335111061+05:30","level":"INFO","msg":"stream: closed","id":"44ui1hed"}

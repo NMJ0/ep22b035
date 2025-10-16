@@ -1,0 +1,549 @@
+/home/ep22b035/.local/lib/python3.13/site-packages/avalanche/training/templates/base.py:468: PositionalArgumentsDeprecatedWarning: Avalanche is transitioning to strategy constructors that accept named (keyword) arguments only. This is done to ensure that there is no confusion regarding the meaning of each argument (strategies can have many arguments). Your are passing 3 positional arguments to the Naive.__init__ method. Consider passing them as names arguments. The ability to pass positional arguments will be removed in the future.
+  warnings.warn(error_str, category=PositionalArgumentsDeprecatedWarning)
+Starting experiment...
+Start of experience:  0
+Current Classes:  [2, 6]
+-- >> Start of training phase << --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:06<00:00,  3.53it/s]
+Epoch 0 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 1.1811
+	Loss_MB/train_phase/train_stream/Task000 = 0.4189
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.6895
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.8989
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:06<00:00,  3.59it/s]
+Epoch 1 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.2661
+	Loss_MB/train_phase/train_stream/Task000 = 0.1829
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9379
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9707
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:06<00:00,  3.52it/s]
+Epoch 2 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.1782
+	Loss_MB/train_phase/train_stream/Task000 = 0.1413
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9499
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9601
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:06<00:00,  3.63it/s]
+Epoch 3 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.1454
+	Loss_MB/train_phase/train_stream/Task000 = 0.1312
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9560
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9681
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:06<00:00,  3.53it/s]
+Epoch 4 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.1272
+	Loss_MB/train_phase/train_stream/Task000 = 0.1166
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9599
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9574
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:06<00:00,  3.49it/s]
+Epoch 5 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.1163
+	Loss_MB/train_phase/train_stream/Task000 = 0.1402
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9637
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9548
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:06<00:00,  3.43it/s]
+Epoch 6 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.1079
+	Loss_MB/train_phase/train_stream/Task000 = 0.1165
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9651
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9628
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:06<00:00,  3.67it/s]
+Epoch 7 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.1006
+	Loss_MB/train_phase/train_stream/Task000 = 0.0929
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9667
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9681
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:06<00:00,  3.56it/s]
+Epoch 8 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0963
+	Loss_MB/train_phase/train_stream/Task000 = 0.0768
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9684
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9761
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:06<00:00,  3.63it/s]
+Epoch 9 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0910
+	Loss_MB/train_phase/train_stream/Task000 = 0.0707
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9693
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9814
+-- >> End of training phase << --
+Training completed
+Computing accuracy on the whole test set
+-- >> Start of eval phase << --
+-- Starting eval on experience 0 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:02<00:00,  6.77it/s]
+> Eval on experience 0 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp000 = 0.0711
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp000 = 0.9754
+-- Starting eval on experience 1 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 22/22 [00:03<00:00,  7.11it/s]
+> Eval on experience 1 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp001 = 7.2683
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp001 = 0.0000
+-- Starting eval on experience 2 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 19/19 [00:02<00:00,  6.78it/s]
+> Eval on experience 2 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp002 = 6.6537
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp002 = 0.0000
+-- Starting eval on experience 3 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:03<00:00,  6.62it/s]
+> Eval on experience 3 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp003 = 7.6398
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp003 = 0.0000
+-- Starting eval on experience 4 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 21/21 [00:03<00:00,  6.97it/s]
+> Eval on experience 4 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp004 = 7.3997
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp004 = 0.0000
+-- >> End of eval phase << --
+	ConfusionMatrix_Stream/eval_phase/test_stream =
+tensor([[   0,    0,  412,    0,    0,    0,  568,    0,    0,    0],
+        [   0,    0, 1060,    0,    0,    0,   75,    0,    0,    0],
+        [   0,    0,  995,    0,    0,    0,   37,    0,    0,    0],
+        [   0,    0,  922,    0,    0,    0,   88,    0,    0,    0],
+        [   0,    0,  257,    0,    0,    0,  725,    0,    0,    0],
+        [   0,    0,  479,    0,    0,    0,  413,    0,    0,    0],
+        [   0,    0,   12,    0,    0,    0,  946,    0,    0,    0],
+        [   0,    0,  855,    0,    0,    0,  173,    0,    0,    0],
+        [   0,    0,  819,    0,    0,    0,  155,    0,    0,    0],
+        [   0,    0,  544,    0,    0,    0,  465,    0,    0,    0]])
+	Loss_Stream/eval_phase/test_stream/Task000 = 5.8216
+	StreamForgetting/eval_phase/test_stream = 0.0000
+	Top1_Acc_Stream/eval_phase/test_stream/Task000 = 0.1941
+Start of experience:  1
+Current Classes:  [8, 1]
+-- >> Start of training phase << --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 26/26 [00:07<00:00,  3.63it/s]
+Epoch 0 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 2.3999
+	Loss_MB/train_phase/train_stream/Task000 = 0.3672
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.4913
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9355
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 26/26 [00:07<00:00,  3.67it/s]
+Epoch 1 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.2209
+	Loss_MB/train_phase/train_stream/Task000 = 0.1165
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9484
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9892
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 26/26 [00:07<00:00,  3.62it/s]
+Epoch 2 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.1380
+	Loss_MB/train_phase/train_stream/Task000 = 0.1320
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9599
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9462
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 26/26 [00:07<00:00,  3.66it/s]
+Epoch 3 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.1144
+	Loss_MB/train_phase/train_stream/Task000 = 0.1556
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9654
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9355
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 26/26 [00:07<00:00,  3.63it/s]
+Epoch 4 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.1027
+	Loss_MB/train_phase/train_stream/Task000 = 0.1182
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9662
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9677
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 26/26 [00:07<00:00,  3.66it/s]
+Epoch 5 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0935
+	Loss_MB/train_phase/train_stream/Task000 = 0.0586
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9701
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 1.0000
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 26/26 [00:07<00:00,  3.68it/s]
+Epoch 6 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0896
+	Loss_MB/train_phase/train_stream/Task000 = 0.0733
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9710
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9785
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 26/26 [00:07<00:00,  3.66it/s]
+Epoch 7 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0861
+	Loss_MB/train_phase/train_stream/Task000 = 0.0735
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9711
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9785
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 26/26 [00:07<00:00,  3.66it/s]
+Epoch 8 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0796
+	Loss_MB/train_phase/train_stream/Task000 = 0.0966
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9740
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9677
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 26/26 [00:07<00:00,  3.69it/s]
+Epoch 9 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0765
+	Loss_MB/train_phase/train_stream/Task000 = 0.0712
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9746
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9677
+-- >> End of training phase << --
+Training completed
+Computing accuracy on the whole test set
+-- >> Start of eval phase << --
+-- Starting eval on experience 0 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:02<00:00,  6.74it/s]
+> Eval on experience 0 (Task 0) from test stream ended.
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp000 = 0.9749
+	Loss_Exp/eval_phase/test_stream/Task000/Exp000 = 6.4828
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp000 = 0.0005
+-- Starting eval on experience 1 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 22/22 [00:03<00:00,  7.10it/s]
+> Eval on experience 1 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp001 = 0.0485
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp001 = 0.9858
+-- Starting eval on experience 2 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 19/19 [00:02<00:00,  6.61it/s]
+> Eval on experience 2 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp002 = 8.4814
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp002 = 0.0000
+-- Starting eval on experience 3 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:02<00:00,  6.69it/s]
+> Eval on experience 3 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp003 = 9.8190
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp003 = 0.0000
+-- Starting eval on experience 4 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 21/21 [00:03<00:00,  6.75it/s]
+> Eval on experience 4 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp004 = 8.2938
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp004 = 0.0000
+-- >> End of eval phase << --
+	ConfusionMatrix_Stream/eval_phase/test_stream =
+tensor([[   0,    2,    0,    0,    0,    0,    0,    0,  978,    0],
+        [   0, 1116,    0,    0,    0,    0,    0,    0,   19,    0],
+        [   0,  178,    0,    0,    0,    0,    0,    0,  854,    0],
+        [   0,   52,    0,    0,    0,    0,    0,    0,  958,    0],
+        [   0,   41,    0,    0,    0,    0,    0,    0,  941,    0],
+        [   0,   65,    0,    0,    0,    0,    0,    0,  827,    0],
+        [   0,   29,    0,    0,    0,    0,    1,    0,  928,    0],
+        [   0,  115,    0,    0,    0,    0,    0,    0,  913,    0],
+        [   0,   11,    0,    0,    0,    0,    0,    0,  963,    0],
+        [   0,   33,    0,    0,    0,    0,    0,    0,  976,    0]])
+	Loss_Stream/eval_phase/test_stream/Task000 = 6.5330
+	StreamForgetting/eval_phase/test_stream = 0.9749
+	Top1_Acc_Stream/eval_phase/test_stream/Task000 = 0.2080
+Start of experience:  2
+Current Classes:  [4, 5]
+-- >> Start of training phase << --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 23/23 [00:06<00:00,  3.68it/s]
+Epoch 0 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 3.3109
+	Loss_MB/train_phase/train_stream/Task000 = 0.8676
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.3060
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.8441
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 23/23 [00:06<00:00,  3.64it/s]
+Epoch 1 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.4471
+	Loss_MB/train_phase/train_stream/Task000 = 0.2492
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9205
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9582
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 23/23 [00:06<00:00,  3.60it/s]
+Epoch 2 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.1984
+	Loss_MB/train_phase/train_stream/Task000 = 0.1736
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9560
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9430
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 23/23 [00:06<00:00,  3.52it/s]
+Epoch 3 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.1443
+	Loss_MB/train_phase/train_stream/Task000 = 0.1557
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9634
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9582
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 23/23 [00:06<00:00,  3.73it/s]
+Epoch 4 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.1189
+	Loss_MB/train_phase/train_stream/Task000 = 0.1022
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9682
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9734
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 23/23 [00:06<00:00,  3.69it/s]
+Epoch 5 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.1008
+	Loss_MB/train_phase/train_stream/Task000 = 0.1109
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9751
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9658
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 23/23 [00:06<00:00,  3.64it/s]
+Epoch 6 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0886
+	Loss_MB/train_phase/train_stream/Task000 = 0.1030
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9778
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9620
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 23/23 [00:06<00:00,  3.66it/s]
+Epoch 7 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0828
+	Loss_MB/train_phase/train_stream/Task000 = 0.0923
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9778
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9810
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 23/23 [00:06<00:00,  3.65it/s]
+Epoch 8 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0739
+	Loss_MB/train_phase/train_stream/Task000 = 0.0501
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9810
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9886
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 23/23 [00:06<00:00,  3.66it/s]
+Epoch 9 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0681
+	Loss_MB/train_phase/train_stream/Task000 = 0.0571
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9837
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9772
+-- >> End of training phase << --
+Training completed
+Computing accuracy on the whole test set
+-- >> Start of eval phase << --
+-- Starting eval on experience 0 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:02<00:00,  6.67it/s]
+> Eval on experience 0 (Task 0) from test stream ended.
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp000 = 0.9754
+	Loss_Exp/eval_phase/test_stream/Task000/Exp000 = 6.6486
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp000 = 0.0000
+-- Starting eval on experience 1 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 22/22 [00:03<00:00,  6.86it/s]
+> Eval on experience 1 (Task 0) from test stream ended.
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp001 = 0.9844
+	Loss_Exp/eval_phase/test_stream/Task000/Exp001 = 5.7187
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp001 = 0.0014
+-- Starting eval on experience 2 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 19/19 [00:02<00:00,  6.67it/s]
+> Eval on experience 2 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp002 = 0.0462
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp002 = 0.9872
+-- Starting eval on experience 3 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:02<00:00,  6.78it/s]
+> Eval on experience 3 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp003 = 10.4597
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp003 = 0.0000
+-- Starting eval on experience 4 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 21/21 [00:03<00:00,  6.78it/s]
+> Eval on experience 4 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp004 = 8.8609
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp004 = 0.0000
+-- >> End of eval phase << --
+	ConfusionMatrix_Stream/eval_phase/test_stream =
+tensor([[   0,    0,    0,    0,   11,  969,    0,    0,    0,    0],
+        [   0,    3,    0,    0,   88, 1044,    0,    0,    0,    0],
+        [   0,    0,    0,    0,  384,  648,    0,    0,    0,    0],
+        [   0,    0,    0,    0,   30,  980,    0,    0,    0,    0],
+        [   0,    0,    0,    0,  974,    8,    0,    0,    0,    0],
+        [   0,    0,    0,    0,   16,  876,    0,    0,    0,    0],
+        [   0,    0,    0,    0,  605,  353,    0,    0,    0,    0],
+        [   0,    0,    0,    0,  913,  115,    0,    0,    0,    0],
+        [   0,    0,    0,    0,  113,  861,    0,    0,    0,    0],
+        [   0,    0,    0,    0,  928,   81,    0,    0,    0,    0]])
+	Loss_Stream/eval_phase/test_stream/Task000 = 6.4241
+	StreamForgetting/eval_phase/test_stream = 0.9799
+	Top1_Acc_Stream/eval_phase/test_stream/Task000 = 0.1853
+Start of experience:  3
+Current Classes:  [0, 9]
+-- >> Start of training phase << --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:06<00:00,  3.64it/s]
+Epoch 0 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 3.5814
+	Loss_MB/train_phase/train_stream/Task000 = 0.5577
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.3964
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9677
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:06<00:00,  3.61it/s]
+Epoch 1 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.2517
+	Loss_MB/train_phase/train_stream/Task000 = 0.1378
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9672
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9731
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:06<00:00,  3.75it/s]
+Epoch 2 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.1080
+	Loss_MB/train_phase/train_stream/Task000 = 0.0828
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9727
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9812
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:06<00:00,  3.65it/s]
+Epoch 3 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0832
+	Loss_MB/train_phase/train_stream/Task000 = 0.0819
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9794
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9758
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:06<00:00,  3.69it/s]
+Epoch 4 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0715
+	Loss_MB/train_phase/train_stream/Task000 = 0.0656
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9816
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9812
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:06<00:00,  3.70it/s]
+Epoch 5 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0629
+	Loss_MB/train_phase/train_stream/Task000 = 0.0451
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9836
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9946
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:06<00:00,  3.60it/s]
+Epoch 6 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0587
+	Loss_MB/train_phase/train_stream/Task000 = 0.0488
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9837
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9919
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:06<00:00,  3.61it/s]
+Epoch 7 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0550
+	Loss_MB/train_phase/train_stream/Task000 = 0.0338
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9853
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9919
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:06<00:00,  3.65it/s]
+Epoch 8 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0500
+	Loss_MB/train_phase/train_stream/Task000 = 0.0598
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9870
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9812
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 24/24 [00:06<00:00,  3.63it/s]
+Epoch 9 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0454
+	Loss_MB/train_phase/train_stream/Task000 = 0.0464
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9882
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9892
+-- >> End of training phase << --
+Training completed
+Computing accuracy on the whole test set
+-- >> Start of eval phase << --
+-- Starting eval on experience 0 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:03<00:00,  6.63it/s]
+> Eval on experience 0 (Task 0) from test stream ended.
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp000 = 0.9754
+	Loss_Exp/eval_phase/test_stream/Task000/Exp000 = 5.7598
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp000 = 0.0000
+-- Starting eval on experience 1 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 22/22 [00:03<00:00,  7.02it/s]
+> Eval on experience 1 (Task 0) from test stream ended.
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp001 = 0.9678
+	Loss_Exp/eval_phase/test_stream/Task000/Exp001 = 5.1383
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp001 = 0.0180
+-- Starting eval on experience 2 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 19/19 [00:02<00:00,  6.57it/s]
+> Eval on experience 2 (Task 0) from test stream ended.
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp002 = 0.9872
+	Loss_Exp/eval_phase/test_stream/Task000/Exp002 = 7.1878
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp002 = 0.0000
+-- Starting eval on experience 3 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:02<00:00,  6.81it/s]
+> Eval on experience 3 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp003 = 0.0362
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp003 = 0.9899
+-- Starting eval on experience 4 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 21/21 [00:03<00:00,  6.96it/s]
+> Eval on experience 4 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp004 = 8.1118
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp004 = 0.0000
+-- >> End of eval phase << --
+	ConfusionMatrix_Stream/eval_phase/test_stream =
+tensor([[ 977,    0,    0,    0,    0,    0,    0,    0,    0,    3],
+        [  10,   38,    0,    0,    0,    0,    0,    0,    0, 1087],
+        [ 576,    4,    0,    0,    0,    0,    0,    0,    0,  452],
+        [ 560,    0,    0,    0,    0,    0,    0,    0,    0,  450],
+        [   6,    0,    0,    0,    0,    0,    0,    0,    0,  976],
+        [ 548,    0,    0,    0,    0,    0,    0,    0,    0,  344],
+        [ 473,    0,    0,    0,    0,    0,    0,    0,    0,  485],
+        [  13,    0,    0,    0,    0,    0,    0,    0,    0, 1015],
+        [ 244,    0,    0,    0,    0,    0,    0,    0,    0,  730],
+        [  17,    0,    0,    0,    0,    0,    0,    0,    0,  992]])
+	Loss_Stream/eval_phase/test_stream/Task000 = 5.2372
+	StreamForgetting/eval_phase/test_stream = 0.9768
+	Top1_Acc_Stream/eval_phase/test_stream/Task000 = 0.2007
+Start of experience:  4
+Current Classes:  [3, 7]
+-- >> Start of training phase << --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:06<00:00,  3.64it/s]
+Epoch 0 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 3.3439
+	Loss_MB/train_phase/train_stream/Task000 = 1.2437
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.2682
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9167
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:06<00:00,  3.72it/s]
+Epoch 1 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.5371
+	Loss_MB/train_phase/train_stream/Task000 = 0.2336
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9409
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9495
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:06<00:00,  3.64it/s]
+Epoch 2 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.1711
+	Loss_MB/train_phase/train_stream/Task000 = 0.1678
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9564
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9596
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:06<00:00,  3.58it/s]
+Epoch 3 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.1295
+	Loss_MB/train_phase/train_stream/Task000 = 0.1297
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9645
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9596
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:06<00:00,  3.70it/s]
+Epoch 4 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.1079
+	Loss_MB/train_phase/train_stream/Task000 = 0.0898
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9689
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9798
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:06<00:00,  3.66it/s]
+Epoch 5 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0976
+	Loss_MB/train_phase/train_stream/Task000 = 0.1313
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9714
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9520
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:06<00:00,  3.59it/s]
+Epoch 6 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0934
+	Loss_MB/train_phase/train_stream/Task000 = 0.0804
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9716
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9722
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:06<00:00,  3.63it/s]
+Epoch 7 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0871
+	Loss_MB/train_phase/train_stream/Task000 = 0.0555
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9742
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9924
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:07<00:00,  3.39it/s]
+Epoch 8 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0863
+	Loss_MB/train_phase/train_stream/Task000 = 0.0705
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9743
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9798
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 25/25 [00:06<00:00,  3.58it/s]
+Epoch 9 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0803
+	Loss_MB/train_phase/train_stream/Task000 = 0.0910
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9758
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9747
+-- >> End of training phase << --
+Training completed
+Computing accuracy on the whole test set
+-- >> Start of eval phase << --
+-- Starting eval on experience 0 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:02<00:00,  6.81it/s]
+> Eval on experience 0 (Task 0) from test stream ended.
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp000 = 0.9749
+	Loss_Exp/eval_phase/test_stream/Task000/Exp000 = 6.4544
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp000 = 0.0005
+-- Starting eval on experience 1 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 22/22 [00:03<00:00,  6.98it/s]
+> Eval on experience 1 (Task 0) from test stream ended.
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp001 = 0.9853
+	Loss_Exp/eval_phase/test_stream/Task000/Exp001 = 6.1967
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp001 = 0.0005
+-- Starting eval on experience 2 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 19/19 [00:02<00:00,  6.66it/s]
+> Eval on experience 2 (Task 0) from test stream ended.
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp002 = 0.9872
+	Loss_Exp/eval_phase/test_stream/Task000/Exp002 = 7.5422
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp002 = 0.0000
+-- Starting eval on experience 3 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:02<00:00,  6.92it/s]
+> Eval on experience 3 (Task 0) from test stream ended.
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp003 = 0.9899
+	Loss_Exp/eval_phase/test_stream/Task000/Exp003 = 6.2513
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp003 = 0.0000
+-- Starting eval on experience 4 (Task 0) from test stream --
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 21/21 [00:02<00:00,  7.03it/s]
+> Eval on experience 4 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp004 = 0.0754
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp004 = 0.9745
+-- >> End of eval phase << --
+	ConfusionMatrix_Stream/eval_phase/test_stream =
+tensor([[   0,    0,    0,  886,    0,    0,    0,   94,    0,    0],
+        [   0,    1,    0,  866,    0,    0,    0,  268,    0,    0],
+        [   0,    0,    0,  858,    0,    0,    0,  174,    0,    0],
+        [   0,    0,    0,  982,    0,    0,    0,   28,    0,    0],
+        [   0,    0,    0,   81,    0,    0,    0,  901,    0,    0],
+        [   0,    0,    0,  757,    0,    0,    0,  135,    0,    0],
+        [   0,    0,    0,  555,    0,    0,    1,  402,    0,    0],
+        [   0,    0,    0,   24,    0,    0,    0, 1004,    0,    0],
+        [   0,    0,    0,  868,    0,    0,    0,  106,    0,    0],
+        [   0,    0,    0,  103,    0,    0,    0,  906,    0,    0]])
+	Loss_Stream/eval_phase/test_stream/Task000 = 5.2634
+	StreamForgetting/eval_phase/test_stream = 0.9843
+	Top1_Acc_Stream/eval_phase/test_stream/Task000 = 0.1988
+Model saved as final_splitmnist_model.pth

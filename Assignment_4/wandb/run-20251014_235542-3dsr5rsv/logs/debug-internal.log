@@ -1,0 +1,12 @@
+{"time":"2025-10-14T23:55:42.485725349+05:30","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-14T23:55:42.872470519+05:30","level":"INFO","msg":"stream: created new stream","id":"3dsr5rsv"}
+{"time":"2025-10-14T23:55:42.872601432+05:30","level":"INFO","msg":"handler: started","stream_id":"3dsr5rsv"}
+{"time":"2025-10-14T23:55:42.872758306+05:30","level":"INFO","msg":"stream: started","id":"3dsr5rsv"}
+{"time":"2025-10-14T23:55:42.872834318+05:30","level":"INFO","msg":"writer: started","stream_id":"3dsr5rsv"}
+{"time":"2025-10-14T23:55:42.872883999+05:30","level":"INFO","msg":"sender: started","stream_id":"3dsr5rsv"}
+{"time":"2025-10-14T23:56:07.182156041+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.003157509}],"total_operations":1}}
+{"time":"2025-10-14T23:56:08.886602655+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-14T23:56:09.255263397+05:30","level":"INFO","msg":"stream: closing","id":"3dsr5rsv"}
+{"time":"2025-10-14T23:56:09.255286998+05:30","level":"INFO","msg":"handler: closed","stream_id":"3dsr5rsv"}
+{"time":"2025-10-14T23:56:09.255396901+05:30","level":"INFO","msg":"sender: closed","stream_id":"3dsr5rsv"}
+{"time":"2025-10-14T23:56:09.255411661+05:30","level":"INFO","msg":"stream: closed","id":"3dsr5rsv"}

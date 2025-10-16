@@ -1,0 +1,1 @@
+{"accuracy":0.9861,"total_accumulate_ops":1.8127545182e+06,"total_mac_ops":194688,"timesteps":19,"_runtime":18,"_timestamp":1.7604659843245947e+09,"_step":0,"energy_ann_nJ":895564.7999999999,"conversion_job_id":4,"total_energy":952809.6795221051,"energy_snn_nJ":57244.879522105264,"split_index":4,"_wandb":{"runtime":18}}

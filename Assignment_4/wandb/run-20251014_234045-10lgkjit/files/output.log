@@ -1,0 +1,7 @@
+---------------------------------------------
+100%|██████████| 600/600 [00:04<00:00, 142.07it/s]
+Simulating...
+100%|██████████| 100/100 [00:02<00:00, 38.04it/s]
+T=23, Split=0, Conv=4
+Accuracy: 0.9737, Total Energy: 198222.55 nJ
+[34m[1mwandb[0m: [32m[41mERROR[0m The nbformat package was not found. It is required to save notebook history.

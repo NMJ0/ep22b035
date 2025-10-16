@@ -1,0 +1,41 @@
+/home/ep22b035/.local/lib/python3.13/site-packages/avalanche/training/templates/base.py:468: PositionalArgumentsDeprecatedWarning: Avalanche is transitioning to strategy constructors that accept named (keyword) arguments only. This is done to ensure that there is no confusion regarding the meaning of each argument (strategies can have many arguments). Your are passing 3 positional arguments to the Naive.__init__ method. Consider passing them as names arguments. The ability to pass positional arguments will be removed in the future.
+  warnings.warn(error_str, category=PositionalArgumentsDeprecatedWarning)
+Starting experiment...
+Start of experience:  0
+Current Classes:  [2, 6]
+-- >> Start of training phase << --
+  4%|█████▌                                                                                                                              | 1/24 [00:00<00:09,  2.38it/s]
+Traceback (most recent call last):
+  File "/data/ep22b035/avalanche_tut_1.py", line 60, in <module>
+    res = cl_strategy.train(experience, num_workers=4)
+  File "/home/ep22b035/.local/lib/python3.13/site-packages/avalanche/training/templates/base_sgd.py", line 213, in train
+    super().train(experiences, eval_streams, **kwargs)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ep22b035/.local/lib/python3.13/site-packages/avalanche/training/templates/base.py", line 163, in train
+    self._train_exp(self.experience, eval_streams, **kwargs)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ep22b035/.local/lib/python3.13/site-packages/avalanche/training/templates/base_sgd.py", line 339, in _train_exp
+    self.training_epoch(**kwargs)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/home/ep22b035/.local/lib/python3.13/site-packages/avalanche/training/templates/update_type/sgd_update.py", line 46, in training_epoch
+    self._after_training_iteration(**kwargs)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/home/ep22b035/.local/lib/python3.13/site-packages/avalanche/training/templates/base_sgd.py", line 545, in _after_training_iteration
+    trigger_plugins(self, "after_training_iteration", **kwargs)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ep22b035/.local/lib/python3.13/site-packages/avalanche/training/utils.py", line 75, in trigger_plugins
+    getattr(p, event)(strategy, **kwargs)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/ep22b035/.local/lib/python3.13/site-packages/avalanche/training/plugins/evaluation.py", line 222, in fun
+    return self._update_metrics_and_loggers(strat, item)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/ep22b035/.local/lib/python3.13/site-packages/avalanche/training/plugins/evaluation.py", line 168, in _update_metrics_and_loggers
+    logger.log_metrics(self._metric_values)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ep22b035/.local/lib/python3.13/site-packages/avalanche/logging/base_logger.py", line 92, in log_metrics
+    self.log_single_metric(name, value, x_plot)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ep22b035/.local/lib/python3.13/site-packages/avalanche/logging/wandb_logger.py", line 190, in log_single_metric
+    self.wandb.viz.CustomChart,
+    ^^^^^^^^^^^^^^
+AttributeError: module 'wandb' has no attribute 'viz'

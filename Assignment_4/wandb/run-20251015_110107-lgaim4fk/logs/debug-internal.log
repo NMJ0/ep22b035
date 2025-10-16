@@ -1,0 +1,12 @@
+{"time":"2025-10-15T11:01:07.510575135+05:30","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-15T11:01:07.905838832+05:30","level":"INFO","msg":"stream: created new stream","id":"lgaim4fk"}
+{"time":"2025-10-15T11:01:07.906001053+05:30","level":"INFO","msg":"stream: started","id":"lgaim4fk"}
+{"time":"2025-10-15T11:01:07.905998563+05:30","level":"INFO","msg":"handler: started","stream_id":"lgaim4fk"}
+{"time":"2025-10-15T11:01:07.906066574+05:30","level":"INFO","msg":"sender: started","stream_id":"lgaim4fk"}
+{"time":"2025-10-15T11:01:07.906071204+05:30","level":"INFO","msg":"writer: started","stream_id":"lgaim4fk"}
+{"time":"2025-10-15T11:02:23.534988389+05:30","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2025-10-15T11:02:25.098806937+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-15T11:02:25.43990498+05:30","level":"INFO","msg":"stream: closing","id":"lgaim4fk"}
+{"time":"2025-10-15T11:02:25.43993614+05:30","level":"INFO","msg":"handler: closed","stream_id":"lgaim4fk"}
+{"time":"2025-10-15T11:02:25.440111051+05:30","level":"INFO","msg":"sender: closed","stream_id":"lgaim4fk"}
+{"time":"2025-10-15T11:02:25.440145872+05:30","level":"INFO","msg":"stream: closed","id":"lgaim4fk"}

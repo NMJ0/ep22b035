@@ -1,0 +1,43 @@
+{
+  "os": "Linux-6.8.0-85-generic-x86_64-with-glibc2.17",
+  "python": "CPython 3.8.20",
+  "startedAt": "2025-10-14T18:24:37.547686Z",
+  "program": "/data/ep22b035/Assignment_4/EP22B035_CS6886_A4.ipynb",
+  "codePath": "Assignment_4/EP22B035_CS6886_A4.ipynb",
+  "codePathLocal": "EP22B035_CS6886_A4.ipynb",
+  "email": "ep22b035@smail.iitm.ac.in",
+  "root": "/data/ep22b035/Assignment_4",
+  "host": "AMD6KADA",
+  "executable": "/home/ep22b035/.conda/envs/nmj/bin/python",
+  "cpu_count": 16,
+  "cpu_count_logical": 32,
+  "gpu": "NVIDIA RTX 6000 Ada Generation",
+  "gpu_count": 2,
+  "disk": {
+    "/": {
+      "total": "982820896768",
+      "used": "807967490048"
+    }
+  },
+  "memory": {
+    "total": "270052225024"
+  },
+  "gpu_nvidia": [
+    {
+      "name": "NVIDIA RTX 6000 Ada Generation",
+      "memoryTotal": "51527024640",
+      "cudaCores": 18176,
+      "architecture": "Ada",
+      "uuid": "GPU-c3cd6a95-03e5-8afc-b5e4-b3a7d14eba8d"
+    },
+    {
+      "name": "NVIDIA RTX 6000 Ada Generation",
+      "memoryTotal": "51527024640",
+      "cudaCores": 18176,
+      "architecture": "Ada",
+      "uuid": "GPU-7ff8a1da-79c7-8b83-807f-65b1bf7c0676"
+    }
+  ],
+  "cudaVersion": "12.4",
+  "writerId": "aae9pbs4lk0n1cqcllmx06bt14ycraps"
+}

@@ -1,0 +1,58 @@
+_wandb:
+    value:
+        cli_version: 0.22.1
+        code_path: code/avalanche_tut_1.py
+        e:
+            6p68q41ev4m87qk4mpqfbjrstda426i2:
+                codePath: avalanche_tut_1.py
+                codePathLocal: avalanche_tut_1.py
+                cpu_count: 16
+                cpu_count_logical: 32
+                cudaVersion: "12.4"
+                disk:
+                    /:
+                        total: "982820896768"
+                        used: "779585748992"
+                email: ep22b035@smail.iitm.ac.in
+                executable: /opt/miniconda3/bin/python
+                gpu: NVIDIA RTX 6000 Ada Generation
+                gpu_count: 2
+                gpu_nvidia:
+                    - architecture: Ada
+                      cudaCores: 18176
+                      memoryTotal: "51527024640"
+                      name: NVIDIA RTX 6000 Ada Generation
+                      uuid: GPU-c3cd6a95-03e5-8afc-b5e4-b3a7d14eba8d
+                    - architecture: Ada
+                      cudaCores: 18176
+                      memoryTotal: "51527024640"
+                      name: NVIDIA RTX 6000 Ada Generation
+                      uuid: GPU-7ff8a1da-79c7-8b83-807f-65b1bf7c0676
+                host: AMD6KADA
+                memory:
+                    total: "270052225024"
+                os: Linux-6.8.0-85-generic-x86_64-with-glibc2.35
+                program: /data/ep22b035/avalanche_tut_1.py
+                python: CPython 3.13.0
+                root: /data/ep22b035
+                startedAt: "2025-10-12T11:41:25.134496Z"
+                writerId: 6p68q41ev4m87qk4mpqfbjrstda426i2
+        m: []
+        python_version: 3.13.0
+        t:
+            "1":
+                - 1
+                - 12
+                - 41
+            "2":
+                - 1
+                - 12
+                - 41
+            "3":
+                - 13
+                - 14
+                - 61
+            "4": 3.13.0
+            "5": 0.22.1
+            "12": 0.22.1
+            "13": linux-x86_64

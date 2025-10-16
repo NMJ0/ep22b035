@@ -1,0 +1,1 @@
+{"_wandb":{"runtime":18},"split_index":4,"_runtime":18,"_timestamp":1.76046601569369e+09,"total_mac_ops":194688,"energy_snn_nJ":57728.719253999996,"timesteps":20,"accuracy":0.9863,"_step":0,"total_energy":953293.5192539999,"conversion_job_id":4,"total_accumulate_ops":1.9242906418e+06,"energy_ann_nJ":895564.7999999999}

@@ -1,0 +1,31 @@
+2025-10-15 11:40:24,543 INFO    Thread-118:2652455 [wandb_setup.py:_flush():81] Current SDK version is 0.22.2
+2025-10-15 11:40:24,543 INFO    Thread-118:2652455 [wandb_setup.py:_flush():81] Configure stats pid to 2652455
+2025-10-15 11:40:24,543 INFO    Thread-118:2652455 [wandb_setup.py:_flush():81] Loading settings from /home/ep22b035/.config/wandb/settings
+2025-10-15 11:40:24,543 INFO    Thread-118:2652455 [wandb_setup.py:_flush():81] Loading settings from /data/ep22b035/Assignment_4/wandb/settings
+2025-10-15 11:40:24,543 INFO    Thread-118:2652455 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2025-10-15 11:40:24,543 INFO    Thread-118:2652455 [wandb_init.py:setup_run_log_directory():705] Logging user logs to /data/ep22b035/Assignment_4/wandb/run-20251015_114024-q65u4zcx/logs/debug.log
+2025-10-15 11:40:24,543 INFO    Thread-118:2652455 [wandb_init.py:setup_run_log_directory():706] Logging internal logs to /data/ep22b035/Assignment_4/wandb/run-20251015_114024-q65u4zcx/logs/debug-internal.log
+2025-10-15 11:40:24,543 INFO    Thread-118:2652455 [wandb_init.py:monkeypatch_ipython():624] configuring jupyter hooks <wandb.sdk.wandb_init._WandbInit object at 0x77f190074910>
+2025-10-15 11:40:24,544 INFO    Thread-118:2652455 [wandb_init.py:init():832] calling init triggers
+2025-10-15 11:40:24,544 INFO    Thread-118:2652455 [wandb_init.py:init():837] wandb.init called with sweep_config: {'conversion_job_id': 4, 'split_index': 8, 'timesteps': 3}
+config: {'_wandb': {}}
+2025-10-15 11:40:24,544 INFO    Thread-118:2652455 [wandb_init.py:init():880] starting backend
+2025-10-15 11:40:24,780 INFO    Thread-118:2652455 [wandb_init.py:init():883] sending inform_init request
+2025-10-15 11:40:24,782 INFO    Thread-118:2652455 [wandb_init.py:init():891] backend started and connected
+2025-10-15 11:40:24,783 INFO    Thread-118:2652455 [wandb_run.py:_config_callback():1392] config_cb None None {'conversion_job_id': 4, 'split_index': 8, 'timesteps': 3}
+2025-10-15 11:40:24,786 INFO    Thread-118:2652455 [wandb_run.py:_label_probe_notebook():1330] probe notebook
+2025-10-15 11:40:24,788 INFO    Thread-118:2652455 [wandb_init.py:init():961] updated telemetry
+2025-10-15 11:40:24,789 INFO    Thread-118:2652455 [wandb_init.py:init():985] communicating run to backend with 90.0 second timeout
+2025-10-15 11:40:25,494 INFO    Thread-118:2652455 [wandb_init.py:init():1036] starting run threads in backend
+2025-10-15 11:40:25,588 INFO    Thread-118:2652455 [wandb_run.py:_console_start():2509] atexit reg
+2025-10-15 11:40:25,588 INFO    Thread-118:2652455 [wandb_run.py:_redirect():2357] redirect: wrap_raw
+2025-10-15 11:40:25,588 INFO    Thread-118:2652455 [wandb_run.py:_redirect():2426] Wrapping output streams.
+2025-10-15 11:40:25,588 INFO    Thread-118:2652455 [wandb_run.py:_redirect():2449] Redirects installed.
+2025-10-15 11:40:25,589 INFO    Thread-118:2652455 [wandb_init.py:init():1076] run started, returning control to user process
+2025-10-15 11:42:12,586 INFO    Thread-118:2652455 [wandb_run.py:_finish():2275] finishing run ep22b035-iit-madras-foundation/snn-conversion-sweep_2/q65u4zcx
+2025-10-15 11:42:12,587 INFO    Thread-118:2652455 [jupyter.py:save_ipynb():404] not saving jupyter notebook
+2025-10-15 11:42:12,587 INFO    Thread-118:2652455 [wandb_init.py:_jupyter_teardown():609] cleaning up jupyter logic
+2025-10-15 11:42:12,587 INFO    Thread-118:2652455 [wandb_run.py:_atexit_cleanup():2474] got exitcode: 0
+2025-10-15 11:42:12,587 INFO    Thread-118:2652455 [wandb_run.py:_restore():2456] restore
+2025-10-15 11:42:12,587 INFO    Thread-118:2652455 [wandb_run.py:_restore():2462] restore done
+2025-10-15 11:42:13,913 INFO    Thread-118:2652455 [wandb_run.py:_footer_sync_info():3872] logging synced files

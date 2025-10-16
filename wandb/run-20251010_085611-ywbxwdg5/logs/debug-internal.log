@@ -1,0 +1,13 @@
+{"time":"2025-10-10T08:56:11.773998211+05:30","level":"INFO","msg":"stream: starting","core version":"0.22.1"}
+{"time":"2025-10-10T08:56:12.163363898+05:30","level":"INFO","msg":"stream: created new stream","id":"ywbxwdg5"}
+{"time":"2025-10-10T08:56:12.16343348+05:30","level":"INFO","msg":"handler: started","stream_id":"ywbxwdg5"}
+{"time":"2025-10-10T08:56:12.163530723+05:30","level":"INFO","msg":"stream: started","id":"ywbxwdg5"}
+{"time":"2025-10-10T08:56:12.163562774+05:30","level":"INFO","msg":"writer: started","stream_id":"ywbxwdg5"}
+{"time":"2025-10-10T08:56:12.163564404+05:30","level":"INFO","msg":"sender: started","stream_id":"ywbxwdg5"}
+{"time":"2025-10-10T08:56:12.528326506+05:30","level":"ERROR","msg":"error generating diff","error":"exit status 128"}
+{"time":"2025-10-10T08:56:12.529829679+05:30","level":"ERROR","msg":"error getting latest commit","error":"exit status 128"}
+{"time":"2025-10-10T08:56:18.520664716+05:30","level":"INFO","msg":"stream: closing","id":"ywbxwdg5"}
+{"time":"2025-10-10T08:56:19.4558511+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-10T08:56:19.9478506+05:30","level":"INFO","msg":"handler: closed","stream_id":"ywbxwdg5"}
+{"time":"2025-10-10T08:56:19.948038145+05:30","level":"INFO","msg":"sender: closed","stream_id":"ywbxwdg5"}
+{"time":"2025-10-10T08:56:19.948060456+05:30","level":"INFO","msg":"stream: closed","id":"ywbxwdg5"}

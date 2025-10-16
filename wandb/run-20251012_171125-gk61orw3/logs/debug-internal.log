@@ -1,0 +1,15 @@
+{"time":"2025-10-12T17:11:25.552516987+05:30","level":"INFO","msg":"stream: starting","core version":"0.22.1"}
+{"time":"2025-10-12T17:11:25.935181185+05:30","level":"INFO","msg":"stream: created new stream","id":"gk61orw3"}
+{"time":"2025-10-12T17:11:25.935243866+05:30","level":"INFO","msg":"handler: started","stream_id":"gk61orw3"}
+{"time":"2025-10-12T17:11:25.935333238+05:30","level":"INFO","msg":"stream: started","id":"gk61orw3"}
+{"time":"2025-10-12T17:11:25.935350938+05:30","level":"INFO","msg":"writer: started","stream_id":"gk61orw3"}
+{"time":"2025-10-12T17:11:25.935361028+05:30","level":"INFO","msg":"sender: started","stream_id":"gk61orw3"}
+{"time":"2025-10-12T17:11:26.260239886+05:30","level":"ERROR","msg":"error generating diff","error":"exit status 128"}
+{"time":"2025-10-12T17:11:26.2619522+05:30","level":"ERROR","msg":"error getting latest commit","error":"exit status 128"}
+{"time":"2025-10-12T17:11:41.569282479+05:30","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":2702}
+{"time":"2025-10-12T17:11:41.708947324+05:30","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":5}
+{"time":"2025-10-12T17:11:51.223900643+05:30","level":"INFO","msg":"stream: closing","id":"gk61orw3"}
+{"time":"2025-10-12T17:11:53.231328694+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-12T17:11:53.556903624+05:30","level":"INFO","msg":"handler: closed","stream_id":"gk61orw3"}
+{"time":"2025-10-12T17:11:53.557002446+05:30","level":"INFO","msg":"sender: closed","stream_id":"gk61orw3"}
+{"time":"2025-10-12T17:11:53.557029576+05:30","level":"INFO","msg":"stream: closed","id":"gk61orw3"}
